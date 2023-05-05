@@ -68,3 +68,11 @@ Y Combinator - [course playlist](https://www.youtube.com/playlist?list=PL5q_lef6
 4. Create APIs with explicit and well-documented failure modes
 5. Create APIs that are self-describing and have a clear, specific purpose
 6. Avoid leaking implementation details at all costs (customers will build on this information, creating stickiness)
+
+
+### Von Neumann architecture
+- in
+- out
+- control
+- arithmetic
+- memory
