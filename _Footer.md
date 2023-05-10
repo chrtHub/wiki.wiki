@@ -1,1 +1,1 @@
-"Delete a part. Delete a process step." -Elon Musk
+"Question the requirements. Make the requirements less dumb. Delete a part. Delete a process step." -Elon Musk
