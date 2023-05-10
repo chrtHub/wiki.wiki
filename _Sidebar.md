@@ -1,1 +1,1 @@
-"Question the requirements. Make the requirements less dumb." -Elon Musk
+“Being creative makes you more creative. Being productive makes you more productive.” -Stephen Wolfram
