@@ -7,7 +7,7 @@
   * during component rendering, if an error occurs, the nearest `errorElement` is rendered
   * the error details are provided by the `useRouteError()` hook
 
-## Description of Implementation
+### Description of Implementation
 * `react-error-boundary` is used to bubble both react (e.g. component lifecycle) and non-react (e.g. try-catch) errors into the nearest error boundary, which is based on routes as defined by `react-router` `errorElement` components
 
 ### Implementation
