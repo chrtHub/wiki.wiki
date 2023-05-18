@@ -36,13 +36,9 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 2. Define error elements on routes
 ```ts
 <Route
-  path="gpt/:entity_type?/:conversation_id?"
-  element={
-    <AuthGuard
-      component={GPT}
-      // errorElement={<GPTError />}
-    />
-  }
+  path="/settings"
+  element={<AuthGuard component={Settings} />}
+  errorElement={<Error routeTitle="/settings" />}
 />
 ```
 
