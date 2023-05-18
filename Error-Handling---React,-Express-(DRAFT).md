@@ -8,9 +8,7 @@
   * the error details are provided by the `useRouteError()` hook
 
 ## Description of Implementation
-* Which package is used to catch traditional component-lifecycle rendering errors? 
-* `react-error-boundary` is used to pipe non-react errors into error boundaries
-
+* `react-error-boundary` is used to bubble both react (e.g. component lifecycle) and non-react (e.g. try-catch) errors into the nearest error boundary, which is based on routes as defined by `react-router` `errorElement` components
 
 ### Implementation
 1. Wrap React's `root` in an ErrorBoundary
