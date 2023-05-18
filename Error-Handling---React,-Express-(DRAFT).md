@@ -57,6 +57,11 @@ const { resetBoundary } = useErrorBoundary();
 
 4. In application code, call `showBoundary` to bubble non-react errors into the nearest error boundary
 ```ts
+// Error boundary for specific component
+// TODO 
+```
+```ts
+// Allow bubbling to nearest route-based error boundary
 import { useErrorBoundary } from "react-error-boundary";
 
 const { showBoundary } = useErrorBoundary();
@@ -68,7 +73,7 @@ const showErrorHandler = () => {
     showBoundary(err);
   }
 };
-```
+5. 
 
 ## Express
 // TODO 
