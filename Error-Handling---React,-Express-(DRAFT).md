@@ -42,16 +42,20 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 />
 ```
 
-3. Inside error elements, access the `error`, reset the boundary if desired,  
+3. Inside error elements, access the `error` details
 ```ts
 import { useRouteError } from "react-router-dom";
-import { useErrorBoundary } from "react-error-boundary";
 
 let error = useRouteError();
+```
+And if desired, reset the error state (e.g. retry functionality for network errors)
+```ts
+import { useErrorBoundary } from "react-error-boundary";
+
 const { resetBoundary } = useErrorBoundary();
 ```
 
-4. In application code, call `showBoundary`. This shows error boundary for errors that wouldn't cause React's built-in error boundaries.
+4. In application code, call `showBoundary` to bubble non-react errors into the nearest error boundary
 ```ts
 import { useErrorBoundary } from "react-error-boundary";
 
