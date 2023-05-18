@@ -1,7 +1,7 @@
 ## React
 ### Resources
 * `react-error-boundary` - [npm package](https://www.npmjs.com/package/react-error-boundary)
-  * catches errors that would trigger React's built-in error boundaries
+  * catches errors that would trigger React's built-in error boundaries, e.g. component lifecycle errors
   * catches errors that are passed to the `showBoundary()` function provided by the `useErrorBoundary()` hook, e.g. data fetching errors in a try-catch block
 * React Router's `errorElement` - [docs](https://reactrouter.com/en/main/route/error-element) 
   * during component rendering, if an error occurs, the nearest `errorElement` is rendered
