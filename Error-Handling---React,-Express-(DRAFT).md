@@ -14,12 +14,13 @@
 1. Wrap React's `root` in an ErrorBoundary
 ```ts
 import { ErrorBoundary } from "react-error-boundary";
-import RouteProviderErrorBoundary from "./App/Errors/RouteProviderErrorBoundary";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
     <ErrorBoundary
-      FallbackComponent={RouteProviderErrorBoundary}
+      FallbackComponent={() => {
+        return <p>ErrorBoundary</p>;
+      }}
       // DEV BELOW
       // onError={(error, componentStack) => {
       // logToErrorMonitoring(error, componentStack)
