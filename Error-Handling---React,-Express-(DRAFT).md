@@ -121,5 +121,6 @@ const showErrorHandler = () => {
 ```
 
 ## Express
-// TODO 
-
+* error status? 
+* error message? 
+  * json? send()? 
