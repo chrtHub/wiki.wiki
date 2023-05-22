@@ -9,6 +9,9 @@
 * "The best part is no part"
 * "The machine that builds the machine"
 
+# Aaron 
+"The thing to avoid is a chasm between design and implementation. And I think the way to avoid that is to start with implementation and add design, not to start with design and add implementation." -Aaron
+
 # PG Quotes on Startups
 - "Make something people want." 
 - "Explain what you've learned from users."
