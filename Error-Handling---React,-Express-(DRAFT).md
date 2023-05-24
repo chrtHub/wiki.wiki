@@ -1,5 +1,5 @@
 ## React
-### Resources
+### Error Boundaries
 * `react-error-boundary` - [npm package](https://www.npmjs.com/package/react-error-boundary)
   * catches errors that would trigger React's built-in error boundaries, e.g. component lifecycle errors
   * catches errors that are passed to the `showBoundary()` function provided by the `useErrorBoundary()` hook, e.g. data fetching errors in a try-catch block
@@ -7,10 +7,10 @@
   * during component rendering, if an error occurs, the nearest `errorElement` is rendered
   * the error details are provided by the `useRouteError()` hook
 
-### Description of Implementation
+#### Description of Implementation
 * `react-error-boundary` is used to bubble both react (e.g. component lifecycle) and non-react (e.g. try-catch) errors into the nearest error boundary, which is based on routes as defined by `react-router` `errorElement` components
 
-### Implementation
+#### Implementation
 1. Wrap React's `root` in an ErrorBoundary
 ```ts
 import { ErrorBoundary } from "react-error-boundary";
@@ -119,6 +119,32 @@ const showErrorHandler = () => {
   }
 };
 ```
+
+### AxiosError (DRAFT)
+```ts
+try {
+  // some axios request here
+} catch (err) {
+  if (err instanceof AxiosError) {
+    const axiosError = err as AxiosError;
+    const status = axiosError?.response?.status;
+    const message = axiosError?.response?.data?.toString();
+    const code = axiosError?.code;
+    if (status === 400) {
+      throw new Error(message);
+    } else if (status === 500) {
+      throw new Error("server error, please try again"); // TODO - review this
+    } else if (code === "ERR_NETWORK") {
+      // what to do here?? retry? alert user?
+    }
+  } else {
+    console.log(err); // what to do here?
+  }
+}
+```
+
+### [react-toastify](https://www.npmjs.com/package/react-toastify)
+* `toast()` and `<ToastComponent />`
 
 ## Express
 * error status? 
