@@ -61,7 +61,26 @@ Renaissance vs coin operated salesperson
   * Build product, talk to users, 40-250
   * Get creative. Roll call app was huge. 250-1,000
     * _"That's not a problem, that's a startup!"_ -PG on user traffic melting servers
-  * Wayback - [2014-01-16](https://web.archive.org/web/20140116225505/https://clever.com/), [2014-07-04](https://web.archive.org/web/20140704200717/https://clever.com/), [2015-01-05](https://web.archive.org/web/20150105020446/https://clever.com/), [2015-08-22](https://web.archive.org/web/20150822040440/https://clever.com/), [2016-01-13](https://web.archive.org/web/20160113075523/https://clever.com/), [2016-07-14](https://web.archive.org/web/20160714232635/https://clever.com/), [2017-01-29](https://web.archive.org/web/20170129154628/https://clever.com/), [2017-08-22](https://web.archive.org/web/20170822125759/https://clever.com/), [2018-01-17](https://web.archive.org/web/20180117145155/https://clever.com/), [2018-08-16](https://web.archive.org/web/20180816075006/https://clever.com/), [2019-01-16](https://web.archive.org/web/20190116034332/https://clever.com), [2019-08-22](https://web.archive.org/web/20190822140234/https://clever.com/)
+
+| Date       | Web Archive Link                                                       |
+| ---------- | ---------------------------------------------------------------------- |
+| 2014-01-16 | [Link](https://web.archive.org/web/20140116225505/https://clever.com/) |
+| 2014-07-04 | [Link](https://web.archive.org/web/20140704200717/https://clever.com/) |
+| 2015-01-05 | [Link](https://web.archive.org/web/20150105020446/https://clever.com/) |
+| 2015-08-22 | [Link](https://web.archive.org/web/20150822040440/https://clever.com/) |
+| 2016-01-13 | [Link](https://web.archive.org/web/20160113075523/https://clever.com/) |
+| 2016-07-14 | [Link](https://web.archive.org/web/20160714232635/https://clever.com/) |
+| 2017-01-29 | [Link](https://web.archive.org/web/20170129154628/https://clever.com/) |
+| 2017-08-22 | [Link](https://web.archive.org/web/20170822125759/https://clever.com/) |
+| 2018-01-17 | [Link](https://web.archive.org/web/20180117145155/https://clever.com/) |
+| 2018-08-16 | [Link](https://web.archive.org/web/20180816075006/https://clever.com/) |
+| 2019-01-16 | [Link](https://web.archive.org/web/20190116034332/https://clever.com)  |
+| 2019-08-22 | [Link](https://web.archive.org/web/20190822140234/https://clever.com/) |
+| 2020-02-01 | [Link](https://web.archive.org/web/20200201232748/https://clever.com/) |
+| 2020-08-19 | [Link](https://web.archive.org/web/20200819010059/https://clever.com/) |
+| 2021-01-15 | [Link](https://web.archive.org/web/20210115000712/https://clever.com/) |
+| 2021-08-17 | [Link](https://web.archive.org/web/20210817154645/https://clever.com/) |
+
 
 ### Sales in EdTech
 * [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson - recommended by Tyler Bosmeny and Dan Carroll (Co-Founders, Clever)
