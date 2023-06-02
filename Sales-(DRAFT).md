@@ -28,8 +28,8 @@
   * <<TODO>>
 
 ### Founders of Clever
-tyler@clever.com
-dan@clever.com
+* tyler@clever.com
+* dan@clever.com
 
 # Theory
 
@@ -63,4 +63,8 @@ Renaissance vs coin operated salesperson
     * _"That's not a problem, that's a startup!"_ -PG on user traffic melting servers
 
 ### Sales in EdTech
-* [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson
+* [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson - recommended by Tyler Bosmeny and Dan Carroll (Co-Founders, Clever)
+* [Disrupting Class](https://a.co/d/1063X4P) - recommended by Dan Carroll (Co-Founder, Clever)
+
+### Sales in General
+* [How I raised myself from Failure to Success in Selling](https://a.co/d/aclkW8n) - recommended by Tyler Bosmeny (Co-Founder, Clever)
