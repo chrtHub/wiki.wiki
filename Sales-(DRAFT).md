@@ -33,6 +33,9 @@
 
 # Theory
 
+### Videos
+* A16Z ["All Things Sales!"](https://www.youtube.com/playlist?list=PLM4u6XbiXf5rtyzi7g-5ObKubmZFiTIlD) video series
+
 ### Sales Funnel
 * prospects
 * <<talks?>>
@@ -82,9 +85,9 @@ Renaissance vs coin operated salesperson
 | 2021-08-17 | [Link](https://web.archive.org/web/20210817154645/https://clever.com/) |
 
 
-### Sales in EdTech
+### Sales Books & Papers - EdTech
 * [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson - recommended by Tyler Bosmeny and Dan Carroll (Co-Founders, Clever)
 * [Disrupting Class](https://a.co/d/1063X4P) - recommended by Dan Carroll (Co-Founder, Clever)
 
-### Sales in General
+### Sales Books - General
 * [How I raised myself from Failure to Success in Selling](https://a.co/d/aclkW8n) - recommended by Tyler Bosmeny (Co-Founder, Clever)
