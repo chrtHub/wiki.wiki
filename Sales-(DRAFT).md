@@ -1,17 +1,17 @@
 # Practice
 
-## Growth Obsession (goal of growing 10% per week)
+### Growth Obsession (goal of growing 10% per week)
 * "How many schools are you in?" -PG to Clever 
   * Grow that 10% per week. 
   * 1.1^13 = 3.5 (3 months)
   * 1.1^26 = 12 (6 months)
 * Monjo: 0 as of 2023-06-02
 
-## CRM
+### CRM
 * what software to use? 
 * Salesforce, Apollo, etc.
 
-# What to do at each stage of the funnel w/ resources
+### What to do at each stage of the funnel w/ resources
 * <<prospect>>
 * <<talks>>
   * [YC Template Sales Agreement](https://www.ycombinator.com/sales_agreement)
@@ -33,13 +33,13 @@ dan@clever.com
 
 # Theory
 
-## Sales Funnel
+### Sales Funnel
 * prospects
 * <<talks?>>
 * closing
 * revenue
 
-## Sales lifecycle at a company
+### Sales lifecycle at a company
 Initiation, transition, mature? (See a16z video)
 Renaissance vs coin operated salesperson 
 
@@ -47,7 +47,7 @@ Renaissance vs coin operated salesperson
 <<add the curve here>>
 2.5% innovators, rest of bell curve 
 
-## Sales Case Studies
+### Sales Case Studies
 Growing Clever from 4 to 1,000 schools in one summer - [video](https://www.youtube.com/watch?v=2n5ARYlRyo0)
 * Personal Network, 1-4
 * Evangelism, 4-40
