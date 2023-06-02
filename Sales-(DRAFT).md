@@ -47,20 +47,20 @@ Renaissance vs coin operated salesperson
 <<add the curve here>>
 2.5% innovators, rest of bell curve 
 
-### Sales Case Studies
-Growing Clever from 4 to 1,000 schools in one summer - [video](https://www.youtube.com/watch?v=2n5ARYlRyo0)
-* Personal Network, 1-4
-* Evangelism, 4-40
-* Build product, talk to users, 40-250
-* Get creative. Roll call app was huge. 250-1,000
-  * _"That's not a problem, that's a startup!"_ -PG on user traffic melting servers
-
-* <<TODO>>
+### Examples by type of buyer
   * Sell to districts - clever
   * Sell to school - Mystery Science? is this correct?
   * Sell to teachers - Teachers Pay Teachers? is this correct? 
   * What about Newsela?
   * Map out the sales history of top edtech companies? 
+
+### Sales Case Studies
+* Growing Clever from 4 to 1,000 schools in one summer - [video](https://www.youtube.com/watch?v=2n5ARYlRyo0)
+  * Personal Network, 1-4
+  * Evangelism, 4-40
+  * Build product, talk to users, 40-250
+  * Get creative. Roll call app was huge. 250-1,000
+    * _"That's not a problem, that's a startup!"_ -PG on user traffic melting servers
 
 ### Sales in EdTech
 * [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson
