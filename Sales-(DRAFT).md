@@ -34,6 +34,8 @@
 # Theory
 
 ### Videos
+* [How To Sell](https://www.youtube.com/watch?v=xZi4kTJG-LE) by Tyler Bosmeny (Co-Founder, Clever)
+* <<other YC stuff>>
 * A16Z ["All Things Sales!"](https://www.youtube.com/playlist?list=PLM4u6XbiXf5rtyzi7g-5ObKubmZFiTIlD) video series
 
 ### Sales Funnel
@@ -42,13 +44,22 @@
 * closing
 * revenue
 
+### Buyers - the innovation adoption curve
+<<add the curve here>>
+2.5% innovators, rest of bell curve 
+
 ### Sales lifecycle at a company
 Initiation, transition, mature? (See a16z video)
 Renaissance vs coin operated salesperson 
 
-## Buyers - the innovation adoption curve
-<<add the curve here>>
-2.5% innovators, rest of bell curve 
+### Sales Books & Papers - EdTech
+* [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson - recommended by Tyler Bosmeny and Dan Carroll (Co-Founders, Clever)
+* [Disrupting Class](https://a.co/d/1063X4P) - recommended by Dan Carroll (Co-Founder, Clever)
+
+### Sales Books - General
+* [How I raised myself from Failure to Success in Selling](https://a.co/d/aclkW8n) - recommended by Tyler Bosmeny (Co-Founder, Clever)
+
+# Sales Case Studies
 
 ### Examples by type of buyer
   * Sell to districts - clever
@@ -57,7 +68,6 @@ Renaissance vs coin operated salesperson
   * What about Newsela?
   * Map out the sales history of top edtech companies? 
 
-### Sales Case Studies
 * Growing Clever from 4 to 1,000 schools in one summer - [video](https://www.youtube.com/watch?v=2n5ARYlRyo0)
   * Personal Network, 1-4
   * Evangelism, 4-40
@@ -83,11 +93,3 @@ Renaissance vs coin operated salesperson
 | 2020-08-19 | [Link](https://web.archive.org/web/20200819010059/https://clever.com/) |
 | 2021-01-15 | [Link](https://web.archive.org/web/20210115000712/https://clever.com/) |
 | 2021-08-17 | [Link](https://web.archive.org/web/20210817154645/https://clever.com/) |
-
-
-### Sales Books & Papers - EdTech
-* [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson - recommended by Tyler Bosmeny and Dan Carroll (Co-Founders, Clever)
-* [Disrupting Class](https://a.co/d/1063X4P) - recommended by Dan Carroll (Co-Founder, Clever)
-
-### Sales Books - General
-* [How I raised myself from Failure to Success in Selling](https://a.co/d/aclkW8n) - recommended by Tyler Bosmeny (Co-Founder, Clever)
