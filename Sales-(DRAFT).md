@@ -1,0 +1,66 @@
+# Practice
+
+## Growth Obsession (goal of growing 10% per week)
+* "How many schools are you in?" -PG to Clever 
+  * Grow that 10% per week. 
+  * 1.1^13 = 3.5 (3 months)
+  * 1.1^26 = 12 (6 months)
+* Monjo: 0 as of 2023-06-02
+
+## CRM
+* what software to use? 
+* Salesforce, Apollo, etc.
+
+# What to do at each stage of the funnel w/ resources
+* <<prospect>>
+* <<talks>>
+  * [YC Template Sales Agreement](https://www.ycombinator.com/sales_agreement)
+* <<closing>>
+
+# Information
+### Contact lists for schools
+* [MDR Education](https://mdreducation.com/education-data/)
+* [Agile Education Marketing](https://agile-ed.com/)
+
+### EdTech Market
+* School districts - count, budgets, admin structure, decision makers
+* Big Ed - companies, reach, products, revenues
+  * <<TODO>>
+
+### Founders of Clever
+tyler@clever.com
+dan@clever.com
+
+# Theory
+
+## Sales Funnel
+* prospects
+* <<talks?>>
+* closing
+* revenue
+
+## Sales lifecycle at a company
+Initiation, transition, mature? (See a16z video)
+Renaissance vs coin operated salesperson 
+
+## Buyers - the innovation adoption curve
+<<add the curve here>>
+2.5% innovators, rest of bell curve 
+
+## Sales Case Studies
+Growing Clever from 4 to 1,000 schools in one summer - [video](https://www.youtube.com/watch?v=2n5ARYlRyo0)
+* Personal Network, 1-4
+* Evangelism, 4-40
+* Build product, talk to users, 40-250
+* Get creative. Roll call app was huge. 250-1,000
+  * _"That's not a problem, that's a startup!"_ -PG on user traffic melting servers
+
+* <<TODO>>
+  * Sell to districts - clever
+  * Sell to school - Mystery Science? is this correct?
+  * Sell to teachers - Teachers Pay Teachers? is this correct? 
+  * What about Newsela?
+  * Map out the sales history of top edtech companies? 
+
+### Sales in EdTech
+* [_"K-12 Entrepreneurship: Slow Entry, Distant Exit"_](https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/15/K12_Entrepreneurship__-1523562447.pdf) by Larry Berge and David Stevenson
