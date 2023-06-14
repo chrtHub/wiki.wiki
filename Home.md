@@ -14,7 +14,7 @@
 "The hardest thing, the thing that is most intellectually demanding, is overall design…in my view…kind of the "functional design" of the system. How do you make the right decisions that are going to be sort of the bedrock on which you construct the system? How do you build things that you're not going to regret later?" ([link](https://www.youtube.com/live/zSiX6jZSSfs?feature=share&t=4558))
 
 # Aaron Carver
-"The thing to avoid is a chasm between visual design and implementation. And I think the way to avoid that is to start with implementation and add visual design, not to start with visual design and add implementation."
+"Something to avoid is a chasm between visual design and implementation. And I think the way to avoid that is to start with implementation and add visual design, not to start with visual design and add implementation."
 
 # PG Quotes on Startups
 - "Make something people want." 
