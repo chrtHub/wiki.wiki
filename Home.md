@@ -1,4 +1,4 @@
-# Elon's Design Thoughts (building products)
+# Elon Musk, design thoughts (building products)
 1. **Question the requirements. Make the requirements less dumb.** - Requirements must have a name attached to them, not a department
 2. **Delete a part. Delete a process step.** - If you are not adding things back in 10% of the time, you are clearly not deleting enough
 3. **Optimize** - Possibly the most common error of a smart engineer is to optimize a thing that should not exist
@@ -9,11 +9,11 @@
 * "The best part is no part"
 * "The machine that builds the machine"
 
-# Stephen Wolfram
+# Stephen Wolfram, design thoughts
 ### The biggest challenge of building software
 "The hardest thing, the thing that is most intellectually demanding, is overall design…in my view…kind of the "functional design" of the system. How do you make the right decisions that are going to be sort of the bedrock on which you construct the system? How do you build things that you're not going to regret later?" ([link](https://www.youtube.com/live/zSiX6jZSSfs?feature=share&t=4558))
 
-# Aaron Carver
+# Aaron Carver, design thoughts
 "Something to avoid is a chasm between visual design and implementation. And I think the way to avoid that is to start with implementation and add visual design, not to start with visual design and add implementation."
 
 # PG Quotes on Startups
