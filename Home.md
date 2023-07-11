@@ -27,6 +27,9 @@
 - "No idea for a product could ever be so clever as the ones you can discover by smashing a beam of prototypes into a beam of users."
 - "Our bodies weren't designed to eat the foods that people in rich countries eat, or to get so little exercise. There may be a similar problem with the way we work: a normal job may be as bad for us intellectually as white flour or sugar is for us physically."
 
+# Other
+"they don't notice when you're there, they notice when you're still there" -anonymous
+
 # Business
 
 ## (1) The electricity metaphor (understanding the forefront of technology)
