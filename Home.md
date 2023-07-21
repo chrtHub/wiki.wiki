@@ -28,7 +28,8 @@
 - "Our bodies weren't designed to eat the foods that people in rich countries eat, or to get so little exercise. There may be a similar problem with the way we work: a normal job may be as bad for us intellectually as white flour or sugar is for us physically."
 
 # Other
-"they don't notice when you're there, they notice when you're still there" -anonymous
+- "they don't notice when you're there, they notice when you're still there" -anonymous
+- "ask for what you want"
 
 # Business
 
