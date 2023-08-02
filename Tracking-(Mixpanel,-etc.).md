@@ -1,11 +1,14 @@
 # Tracking
 
-### CDP (Customer Data Platform), APM (Application Performance Monitoring)
 * Segment - CDP
 * RudderStack - CDP
 * Mixpanel - behavioral analytics
 * Datadog - Infrastructure monitoring + APM
 * [Sentry](https://sentry.io/) - APM, error tracking, and sessions
+
+#### Terms
+* CDP - Customer Data Platform)
+* APM - Application Performance Monitoring)
 
 ### Other
 * Snowflake
