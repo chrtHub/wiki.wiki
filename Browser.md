@@ -18,6 +18,15 @@ linkedin.com###feed-news-module
 linkedin.com##.feed-shared-update-v2.feed-shared-update-v2--minimal-padding.full-height.relative.artdeco-card
 ```
 
+And for Twitter
+```
+twitter.com###accessible-list-1
+twitter.com##aside[aria-label="Who to follow"]
+twitter.com##div[aria-label="Timeline: Trending now"]
+```
+
+![Screenshot 2023-08-01 at 11 34 21 PM](https://github.com/chrtHub/wiki/assets/59704103/3f0aa986-4b94-4ee6-b18f-f3c3012b67ea)
+
 ## Other
 * Cloudflare WARP desktop application is a nice and free VPN
   * WARP may need to be turned off to use services like Netflix and Hulu because they track and block the Cloudflare data center IP addresses
