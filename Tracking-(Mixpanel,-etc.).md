@@ -16,8 +16,6 @@
 ### Mixpanel
 * [Homepage / Dashboard](https://mixpanel.com/)
 * [Mixpanel Docs](https://docs.mixpanel.com/docs/getting-started/what-is-mixpanel)
-
-## Using Mixpanel
 * Events - events which get tracked
 * Users - determined by distinct id
 * Properties - there's event properties and user properties
