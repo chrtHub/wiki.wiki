@@ -35,7 +35,7 @@
 
 ### Videos
 * [How To Sell](https://www.youtube.com/watch?v=xZi4kTJG-LE) by Tyler Bosmeny (Co-Founder, Clever)
-* <<other YC stuff>>
+* other YC stuff
 * A16Z ["All Things Sales!"](https://www.youtube.com/playlist?list=PLM4u6XbiXf5rtyzi7g-5ObKubmZFiTIlD) video series
 
 ### Sales Funnel
