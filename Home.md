@@ -16,6 +16,9 @@
 # Aaron Carver, design thoughts
 "Something to avoid is a chasm between visual design and implementation. And I think the way to avoid that is to start with implementation and add visual design, not to start with visual design and add implementation."
 
+# Mike Feinberg, tools for schools
+"getting started as educational tool builders….I’d start with the end in mind.  What tools are you building that schools both need and want?  And are schools aware of this need and want?  We both know that many schools and school systems don’t have this level of awareness, so if you are selling and proving them with something useful and new in reality, the schools will need to view that new tool and useful in perspective as well.  So I’d be building what schools need and want and what they KNOW they need and want.  I’d focus on smaller chunks to make it easier for a school to try it out.  It’s always easier to get a school to try something as a pilot in the classroom that doesn’t require them to change up everything in every room.  From there, get some pilots going and get some wins.  The wins will then build upon themselves."
+
 # PG Quotes on Startups
 - "Make something people want." 
 - "Explain what you've learned from users."
