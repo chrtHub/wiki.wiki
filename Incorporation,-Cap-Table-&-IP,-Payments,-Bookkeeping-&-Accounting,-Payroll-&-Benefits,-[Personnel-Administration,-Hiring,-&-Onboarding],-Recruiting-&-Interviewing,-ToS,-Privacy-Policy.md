@@ -1,4 +1,4 @@
-* Stripe Atlas [docs](https://stripe.com/docs/atlas)
+* Stripe Atlas [Docs](https://stripe.com/docs/atlas)
 * Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 
 ## Incorporation as "Monjo, Inc.", a Delaware C Corp
@@ -15,14 +15,14 @@
   * TODO - add Stripe Atlas template for relevant IP that predates the company
   * TODO - add Stripe Atlas template for relevant IP created during employment with company
 
-#### Helpful Resources
+#### _Helpful Resources_
   * Atlas Guide - [Equity for founders](https://stripe.com/atlas/guides/equity)
   * Atlas Guide - [Equity for employees](https://stripe.com/guides/equity-for-employees)
 
 ## Bank Account
 * Mercury - [pricing](https://mercury.com/pricing), [Seed Startup Banking](https://mercury.com/seed-startup-banking)
 
-#### Helpful Resources
+#### _Helpful Resources_
 * Atlas Docs - [Bank Accounts](https://stripe.com/docs/atlas/payments-business-bank)
 
 ## Bookkeeping, Taxes, & Accounting
@@ -46,24 +46,26 @@
 * [Xero](https://www.xero.com/us/) - bookkeeping, accounting
   * "Established" plan for $70 - _**what's it include? do we need Xero?**_
 
-#### Helpful Resources
+#### _Helpful Resources_
 * Atlas Guide - [Bookkeeping & Accounting](https://stripe.com/guides/atlas/bookkeeping-and-accounting)
 * Startup Finance for Founders by Peter Reinhardt (Segment)
   * [Part I, Accounting](https://rein.pk/startup-finance-for-founders-part-i-accounting)
   * [Part II, Strategic Finance](https://rein.pk/startup-finance-for-founders-part-ii-strategic-finance)
 
 ## Payroll & Benefits
+* [Rippling](https://www.rippling.com/) - payroll, benefits, time/attendance, hiring/onboarding
 * [Gusto](https://gusto.com/) - payroll, benefits, time/attendance, hiring/onboarding
 
-#### Helpful Resources
+
+#### _Helpful Resources_
 * ...
 
-## Personnel Administration, Hiring, & Onboarding
-* [Gusto](https://gusto.com/) - payroll, benefits, time/attendance, hiring/onboarding
+## Remote and International Employees
+* [Mosey](https://mosey.com/) - state-by-state compliance
 * [Deel](https://www.deel.com/hire-employees)- hiring abroad through an EOR (employer of record)
 
-#### Helpful Resources
-* ...
+#### _Helpful Resources_
+* Atlas Guide - [How to Start a Remote Business](https://stripe.com/guides/atlas/starting-a-remote-company)
 
 ## Payments Processing
 * [stripe](https://stripe.com/) - payments
@@ -71,7 +73,7 @@
   * [stripe docs](https://stripe.com/docs)
   * [stripe API docs](https://stripe.com/docs/api)
 
-#### Helpful Resources
+#### _Helpful Resources_
 * ...
 
 ## Recruiting & Interviewing
@@ -81,14 +83,14 @@
 * Interviewing
   * ?
 
-#### Helpful Resources
+#### _Helpful Resources_
 * ...
 
 ## Terms of Service and Privacy Policy
 * [chrt Terms of Service](https://chrt.com/terms)
 * [chrt Privacy Policy](https://chrt.com/privacy)
 
-#### Helpful Resources
+#### _Helpful Resources_
 * [Automattic's permisively-licensed Terms of Service](https://wordpress.com/tos/)
 * [GitHub's untrademarked (CC0 1.0) Customer Terms Agreement](https://github.com/customer-terms)
 * [Automattic's permisively-licensed Privacy Policy](https://automattic.com/privacy/)
