@@ -76,6 +76,17 @@
 #### _Helpful Resources_
 * ...
 
+## Sales Agreements (Contracts) and Insurance
+* YC's [Template Sales Agreement](https://www.ycombinator.com/sales_agreement)
+* Keep liability limitations at or below insured threshold
+  * TODO - Business Liability Insurance
+  * TODO - Data-Related Insurance
+* TODO - decide if accepting annual prepayment only of quarterly, monthly, etc. billing
+  * _see the "Annual Prepayment" section of Peter Reinhardt's essay on [Strategic Finance](https://rein.pk/startup-finance-for-founders-part-ii-strategic-finance) for why_
+
+## Invoicing
+* TODO - create invoice template
+
 ## Recruiting & Interviewing
 * Recruiting
   * [triplebyte](https://triplebyte.com/about) - interviews, candidates
