@@ -1,27 +1,45 @@
-## Incorporation
-* [Atlas dashboard](https://dashboard.stripe.com/atlas)
-  * TODO - paperwork
-  * TODO - registered agent
-  * TODO - 83(b) declaration
+* All Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 
-## Cap Table & IP 
-* [Pulley](https://pulley.com/) - cap table management
-  * Equity for founders - [Stripe Atlas Guide](https://stripe.com/atlas/guides/equity)
-  * Equity for employees - [Stripe Atlas Guide](https://stripe.com/guides/equity-for-employees)
-* IP ownership - CIIAA (Confidential Information and Invention Assignment Agreement) required in exchange for equity ownership
+## Incorporation
+* CEO/President: Aaron Carver
+* Secretary: Aaron Carver
+* [Stripe Atlas](https://dashboard.stripe.com/atlas)
+  * TODO - submit incorporation paperwork
+  * TODO - submit 83(b) declaration
+* Registered Agent: TBD
+
+## Cap Table Management & IP Assignment
+* TODO - set up on [Pulley](https://pulley.com/)
+* CIIAA (Confidential Information and Invention Assignment Agreement) required in exchange for equity ownership
   * TODO - add Stripe Atlas template for relevant IP that predates the company
   * TODO - add Stripe Atlas template for relevant IP created during employment with company
 
-## Payments
-* [stripe](https://stripe.com/) - payments
-  * [Payments dashboard](https://dashboard.stripe.com/)
-  * [stripe docs](https://stripe.com/docs)
-  * [stripe API docs](https://stripe.com/docs/api)
-  * Providing users with a paid API (TODO)- using stripe to charge for API access with API Gateway, Cognito(??)
-  * Auth?? cognito? customer ids for stripe??
+#### Relevant Guides
+  * Equity for founders - [Stripe Atlas Guide](https://stripe.com/atlas/guides/equity)
+  * Equity for employees - [Stripe Atlas Guide](https://stripe.com/guides/equity-for-employees)
 
-## Bookkeeping & Accounting
+## Bank Account
+* Atlas docs on [Bank Accounts](https://stripe.com/docs/atlas/payments-business-bank)
+* Mercury - [pricing](https://mercury.com/pricing), [Seed Startup Banking](https://mercury.com/seed-startup-banking)
+
+## Bookkeeping, Taxes, & Accounting
+* [Cleer](https://www.cleer.tax/partner/atlas)
+  * Bookkeeping
+    * $295/mo
+* [Bench](https://bench.co/partner/stripe-atlas/)
+  * Bookkeeping
+    * $349/mo
+* [Pilot](https://pilot.com/partner/atlas)
+  * Must purchase bookkeeping and taxes together, must bill annually
+  * Bookkeeping
+    * <$30k/mo expenses, “pre-revenue” $499/mo ($6,000/yr), “core” $699/mo ($8,400/yr)
+  * Taxes
+    * For unprofitable C corps with no foreign subsidiaries - starts at $2,450
+    * For profitable C corps, LLCs, S corps, or businesses with foreign subsidiaries - starts at $4,950
 * [Xero](https://www.xero.com/us/) - bookkeeping, accounting
+
+#### Relevant Guides
+* [Bookkeeping & Accounting](https://stripe.com/guides/atlas/bookkeeping-and-accounting)
 
 ## Payroll & Benefits
 * [Gusto](https://gusto.com/) - payroll, benefits, time/attendance, hiring/onboarding
@@ -29,6 +47,12 @@
 ## Personnel Administration, Hiring, & Onboarding
 * [Gusto](https://gusto.com/) - payroll, benefits, time/attendance, hiring/onboarding
 * [Deel](https://www.deel.com/hire-employees)- hiring abroad through an EOR (employer of record)
+
+## Payments Processing
+* [stripe](https://stripe.com/) - payments
+  * [Payments dashboard](https://dashboard.stripe.com/)
+  * [stripe docs](https://stripe.com/docs)
+  * [stripe API docs](https://stripe.com/docs/api)
 
 ## _Connecting services_
 * Stripe (payments) --integration--> Xero (bookkeeping/accounting) --integration--> Gusto (payroll, benefits, time/attendance, hiring/onboarding)
@@ -41,11 +65,11 @@
   * ?
 
 ## ToS (Terms of Service)
-* TODO - [chrt Terms of Service](https://resources.chrt.com/terms)
+* [chrt Terms of Service](https://chrt.com/terms)
   * [Automattic's permisively-licensed Terms of Service](https://wordpress.com/tos/)
   * [GitHub's untrademarked (CC0 1.0) Customer Terms Agreement](https://github.com/customer-terms)
 
 ## Privacy Policy
-* TODO - [chrt Privacy Policy](https://resources.chrt.com/privacy)
+* [chrt Privacy Policy](https://chrt.com/privacy)
   * [Automattic's permisively-licensed Privacy Policy](https://automattic.com/privacy/)
   * [GitHub's untrademarked (CC0 1.0) privacy policies](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
