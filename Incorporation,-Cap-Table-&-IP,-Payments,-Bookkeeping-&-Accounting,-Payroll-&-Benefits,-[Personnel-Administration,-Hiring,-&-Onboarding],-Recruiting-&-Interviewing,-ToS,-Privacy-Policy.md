@@ -16,8 +16,8 @@
   * TODO - add Stripe Atlas template for relevant IP created during employment with company
 
 #### Relevant Guides
-  * Equity for founders - [Stripe Atlas Guide](https://stripe.com/atlas/guides/equity)
-  * Equity for employees - [Stripe Atlas Guide](https://stripe.com/guides/equity-for-employees)
+  * Atlas guides - [Equity for founders](https://stripe.com/atlas/guides/equity)
+  * Atlas guides - [Equity for employees](https://stripe.com/guides/equity-for-employees)
 
 ## Bank Account
 * Atlas docs on [Bank Accounts](https://stripe.com/docs/atlas/payments-business-bank)
