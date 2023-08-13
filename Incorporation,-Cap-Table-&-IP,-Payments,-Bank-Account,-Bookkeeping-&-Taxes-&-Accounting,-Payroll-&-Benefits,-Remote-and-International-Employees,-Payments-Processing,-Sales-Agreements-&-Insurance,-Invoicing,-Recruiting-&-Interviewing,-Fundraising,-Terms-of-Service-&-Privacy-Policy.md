@@ -1,9 +1,9 @@
 * Stripe Atlas [Docs](https://stripe.com/docs/atlas)
 * Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 
-## Incorporation as "Monjo, Inc.", a Delaware C Corp
-* CEO/President: Aaron Carver
-* Secretary: Aaron Carver
+## Incorporation as "xxxxx, Inc." (name redacted), a Delaware C Corp
+* CEO/President: xxxxx (redacted)
+* Secretary: xxxxx (redacted)
 * [Stripe Atlas](https://dashboard.stripe.com/atlas)
   * TODO - submit incorporation paperwork
   * TODO - submit 83(b) declaration
