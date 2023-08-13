@@ -56,7 +56,6 @@
 * [Rippling](https://www.rippling.com/) - payroll, benefits, time/attendance, hiring/onboarding
 * [Gusto](https://gusto.com/) - payroll, benefits, time/attendance, hiring/onboarding
 
-
 #### _Helpful Resources_
 * ...
 
@@ -93,6 +92,13 @@
   * [greenehouse.io](https://www.greenhouse.io/)
 * Interviewing
   * ?
+
+#### _Helpful Resources_
+* ...
+
+## Fundraising
+* YC's [Safe Financing Documents](https://www.ycombinator.com/documents)
+* YC's [Series A Term Sheet](https://www.ycombinator.com/series_a_term_sheet)
 
 #### _Helpful Resources_
 * ...
