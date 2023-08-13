@@ -25,7 +25,7 @@
 
 ## Bookkeeping, Taxes, & Accounting
 * [Cleer](https://www.cleer.tax/partner/atlas)
-  * Bookkeeping
+  * Bookkeeping - _**does this cover what we need for "accounting"??**_
     * $295/mo
   * Taxes
     * <$5k/yr revenue and expenses - $349 one-time fee
@@ -42,6 +42,7 @@
     * For unprofitable C corps with no foreign subsidiaries - starts at $2,450
     * For profitable C corps, LLCs, S corps, or businesses with foreign subsidiaries - starts at $4,950
 * [Xero](https://www.xero.com/us/) - bookkeeping, accounting
+  * "Established" plan for $70 - _**what's it include? do we need Xero?**_
 
 #### Relevant Guides
 * [Bookkeeping & Accounting](https://stripe.com/guides/atlas/bookkeeping-and-accounting)
