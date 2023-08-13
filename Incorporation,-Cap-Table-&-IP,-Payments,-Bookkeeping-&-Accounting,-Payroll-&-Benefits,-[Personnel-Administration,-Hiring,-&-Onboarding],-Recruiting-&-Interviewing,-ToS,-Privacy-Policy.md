@@ -1,7 +1,7 @@
 * Stripe Atlas [docs](https://stripe.com/docs/atlas)
 * Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 
-## Incorporation
+## Incorporation as "Monjo, Inc.", a Delaware C Corp
 * CEO/President: Aaron Carver
 * Secretary: Aaron Carver
 * [Stripe Atlas](https://dashboard.stripe.com/atlas)
