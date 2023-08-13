@@ -27,9 +27,13 @@
 * [Cleer](https://www.cleer.tax/partner/atlas)
   * Bookkeeping
     * $295/mo
+  * Taxes
+    * <$5k/yr revenue and expenses - $349 one-time fee
+    * $5k-150k/yr revenue and expenses - $749 one-time fee
 * [Bench](https://bench.co/partner/stripe-atlas/)
-  * Bookkeeping
-    * $349/mo
+  * Bookkeeping and Taxes
+    * pay as you go - $349/mo
+    * annual contract - "essential" for $299/mo, "premium" for $399/mo
 * [Pilot](https://pilot.com/partner/atlas)
   * Must purchase bookkeeping and taxes together, must bill annually
   * Bookkeeping
