@@ -1,4 +1,5 @@
-* All Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
+* Stripe Atlas [docs](https://stripe.com/docs/atlas)
+* Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 
 ## Incorporation
 * CEO/President: Aaron Carver
