@@ -44,17 +44,17 @@ CMD python app.py
 ```
 
 ### Build Images - on Mac M1 for AMD64 architecture
-* `docker buildx build --platform linux/amd64 --tag 897621100871.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG .`
+* `docker buildx build --platform linux/amd64 --tag ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG .`
   * Docker Hub: In the OS column, mouseover the Linux penguin to see the image’s architecture
 
 ### Re-tag an Image
-* `docker tag IMAGE_NAME:IMAGE_TAG 897621100871.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - tag image (`chrt` is the ECR repository name)
+* `docker tag IMAGE_NAME:IMAGE_TAG ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - tag image (`chrt` is the ECR repository name)
 
 ### Using Docker on EC2 instance via SSH
 * `sudo amazon-linux-extras install docker`
 * `sudo service docker start`
 * `sudo usermod -a -G docker ec2-user` - adds `ec2-user` to group `docker`. After logging out and logging in, `ec2-user` can execute docker commands without `sudo`
-* `docker run -d --rm -p 80:80 897621100871.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - run a container from an image
+* `docker run -d --rm -p 80:80 ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - run a container from an image
 
 ### Docker Compose
 * [Installing the Compose plugin on linux](https://docs.docker.com/compose/install/linux/)
@@ -86,13 +86,13 @@ docker compose version
 # ECR (Elastic Container Registry)
 
 ### CLI Login for using Docker locally to push to ECR remotely
-* `aws ecr get-login-password | docker login --username AWS --password-stdin 897621100871.dkr.ecr.us-east-1.amazonaws.com` - get login auth token, pass auth token to docker
+* `aws ecr get-login-password | docker login --username AWS --password-stdin ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com` - get login auth token, pass auth token to docker
 
 ### Push Images to ECR 
-* `docker push 897621100871.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - push image to repository
+* `docker push ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com/REST_OF_NAME:TAG` - push image to repository
 
 ### Pull images from ECR
-* `docker pull 897621100871.dkr.ecr.us-east-1.amazonaws.com/chrt:latest` - `chrt` is the repository??
+* `docker pull ACCOUNT_NUMBER.dkr.ecr.us-east-1.amazonaws.com/chrt:latest` - `chrt` is the repository??
 
 ### References
 * [Using Amazon ECR with the AWS CLI](https://docs.aws.amazon.com/AmazonECR/latest/userguide/getting-started-cli.html)
