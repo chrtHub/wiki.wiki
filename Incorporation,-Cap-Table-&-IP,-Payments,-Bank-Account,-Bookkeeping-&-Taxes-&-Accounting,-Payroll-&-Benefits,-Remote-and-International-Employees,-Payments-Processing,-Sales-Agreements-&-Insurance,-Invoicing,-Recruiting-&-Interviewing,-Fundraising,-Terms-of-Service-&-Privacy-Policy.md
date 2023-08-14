@@ -67,10 +67,10 @@
 * Atlas Guide - [How to Start a Remote Business](https://stripe.com/guides/atlas/starting-a-remote-company)
 
 ## Payments Processing
-* [stripe](https://stripe.com/) - payments
+* [Stripe](https://stripe.com/) - payments
   * [Payments dashboard](https://dashboard.stripe.com/)
-  * [stripe docs](https://stripe.com/docs)
-  * [stripe API docs](https://stripe.com/docs/api)
+  * [Stripe docs](https://stripe.com/docs)
+  * [Stripe API docs](https://stripe.com/docs/api)
 
 #### _Helpful Resources_
 * ...
