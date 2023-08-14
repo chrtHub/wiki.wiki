@@ -99,8 +99,10 @@
 * ...
 
 ## Fundraising
-* YC's [Safe Financing Documents](https://www.ycombinator.com/documents)
-* YC's [Series A Term Sheet](https://www.ycombinator.com/series_a_term_sheet)
+* Executing a round - [Clerky Fundraising](https://www.clerky.com/pricing#pay-per-use-fundraising)
+* _Document Templates:_
+  * YC's [Safe Financing Documents](https://www.ycombinator.com/documents)
+  * YC's [Series A Term Sheet](https://www.ycombinator.com/series_a_term_sheet)
 
 #### _Helpful Resources_
 * ...
