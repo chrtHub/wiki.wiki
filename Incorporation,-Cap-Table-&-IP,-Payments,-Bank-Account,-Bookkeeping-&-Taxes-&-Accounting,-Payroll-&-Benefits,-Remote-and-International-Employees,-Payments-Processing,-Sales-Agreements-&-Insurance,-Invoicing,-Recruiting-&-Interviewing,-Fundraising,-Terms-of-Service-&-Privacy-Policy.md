@@ -1,7 +1,9 @@
 * Stripe Atlas [Docs](https://stripe.com/docs/atlas)
 * Stripe Atlas [Guides](https://stripe.com/guides/atlas-guides)
 * [Clerky](https://www.clerky.com/) - "How the best startups get legal paperwork done"
-* [Clerky Help Center](https://help.clerky.com/) - company formation, fundraising, hiring, maintenance, general (other)
+* Clerky - [Help Center](https://help.clerky.com/) - company formation, fundraising, hiring, maintenance, general (other)
+* Clerky - [Legal Concepts for Founder](https://handbooks.clerky.com/legal-concepts)
+* Clerky - [Startup Incorporation for Founders](https://handbooks.clerky.com/startup-incorporation)
 
 ## Incorporation as "xxxxx, Inc." (name redacted), a Delaware C Corp
 * CEO/President: xxxxx (redacted)
