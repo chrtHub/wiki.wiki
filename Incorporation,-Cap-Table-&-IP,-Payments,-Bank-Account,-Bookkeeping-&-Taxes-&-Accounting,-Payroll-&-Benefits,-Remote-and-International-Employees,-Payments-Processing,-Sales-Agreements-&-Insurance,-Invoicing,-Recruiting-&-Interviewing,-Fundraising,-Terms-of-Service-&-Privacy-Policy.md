@@ -12,6 +12,11 @@
   * TODO - submit incorporation paperwork
   * TODO - submit 83(b) declaration
 * Registered Agent: TBD
+  * via [CSC](https://www.cscglobal.com/cscglobal/home/)
+
+## Trademarks
+* United States Patent and Trademark Office - [trademark search](https://tmsearch.uspto.gov/bin/gate.exe?f=tess&state=4804:8oj15e.1.1)
+* Perhaps: xxxx, xxxx AI, xxxx Software
 
 ## Cap Table Management & IP Assignment
 * TODO - set up on [Pulley](https://pulley.com/)
