@@ -4,6 +4,7 @@
 * Clerky - [Help Center](https://help.clerky.com/) - company formation, fundraising, hiring, maintenance, general (other)
 * Clerky - [Legal Concepts for Founder](https://handbooks.clerky.com/legal-concepts)
 * Clerky - [Startup Incorporation for Founders](https://handbooks.clerky.com/startup-incorporation)
+* [Carta](https://carta.com/) - "fundraise, issue equity, and stay compliant"
 
 ## Incorporation as "xxxxx, Inc." (name redacted), a Delaware C Corp
 * CEO/President: xxxxx (redacted)
