@@ -18,6 +18,10 @@
 * United States Patent and Trademark Office - [trademark search](https://tmsearch.uspto.gov/bin/gate.exe?f=tess&state=4804:8oj15e.1.1)
 * Perhaps: xxxx, xxxx AI, xxxx Software
 
+## Mailing Address
+* [Earth Class Mail](https://www.earthclassmail.com/)
+* [virtualpostmail](https://www.virtualpostmail.com/)
+
 ## Cap Table Management & IP Assignment
 * TODO - set up on [Pulley](https://pulley.com/)
 * CIIAA (Confidential Information and Invention Assignment Agreement) required in exchange for equity ownership
