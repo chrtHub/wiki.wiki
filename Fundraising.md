@@ -1,22 +1,21 @@
-
-# Primers
+## Primers
 * YC [Library](https://www.ycombinator.com/library) - broad set of ressources
 * YC Library - [Fundraising and Equity (videos)](https://www.ycombinator.com/library/carousel/Fundraising%20and%20Equity)
 
-# Pitch Deck Design
+## Pitch Deck Design
 * [How to design a better pitch deck](https://www.ycombinator.com/library/4T-how-to-design-a-better-pitch-deck)
 
-# Seed
+## Seed
 * [A guide to seed fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising)
 * [How to build your seed round pitch deck](https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck)
 
-# Series A
+## Series A
 * [How to build a great Series A pitch and deck](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck)
 * [A standard and clean Series A term sheet](https://www.ycombinator.com/library/4P-a-standard-and-clean-series-a-term-sheet)
 * [Series A diligence checklist](https://www.ycombinator.com/library/3h-series-a-diligence-checklist)
 * [YC Blog - recent posts tagged "Series A"](https://www.ycombinator.com/blog/tag/series-a)
 
-Financing Documents
+## Financing Documents
 * [SAFE Financing Documents](https://www.ycombinator.com/documents)
 
 
