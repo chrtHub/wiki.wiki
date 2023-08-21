@@ -1,5 +1,5 @@
 ## Primers
-* YC [Library](https://www.ycombinator.com/library) - broad set of ressources
+* YC [Library](https://www.ycombinator.com/library) - broad set of resources
 * YC Library - [Fundraising and Equity (videos)](https://www.ycombinator.com/library/carousel/Fundraising%20and%20Equity)
 
 ## Pitch Deck Design
