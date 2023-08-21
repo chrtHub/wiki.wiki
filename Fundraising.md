@@ -14,3 +14,4 @@
 * [How to build a great Series A pitch and deck](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck)
 * [A standard and clean Series A term sheet](https://www.ycombinator.com/library/4P-a-standard-and-clean-series-a-term-sheet)
 * [Series A diligence checklist](https://www.ycombinator.com/library/3h-series-a-diligence-checklist)
+* [YC Blog - recent posts tagged "Series A"](https://www.ycombinator.com/blog/tag/series-a)
