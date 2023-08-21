@@ -3,6 +3,7 @@
 * YC Library - [Fundraising and Equity (videos)](https://www.ycombinator.com/library/carousel/Fundraising%20and%20Equity)
 
 ## Pitch Decks, general
+* [Pitch Deck Examples](https://slidebean.com/blog/startups-pitch-deck-examples)
 * [Starting your fundraising pitch deck](https://stripe.com/guides/atlas/pitchdeck) by 4th & King via Stripe Atlas site
 
 ## Pitch Deck Design
