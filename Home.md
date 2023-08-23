@@ -42,6 +42,11 @@
 - "they don't notice when you're there, they notice when you're still there" -anonymous
 - "ask for what you want"
 
+# Essays about Startups
+* [Paul Graham](http://www.paulgraham.com/articles.html)
+* [Marc Andreessen](https://pmarchive.com/)
+* [Sam Altman](https://blog.samaltman.com/)
+
 # Business
 
 ## (1) The electricity metaphor (understanding the forefront of technology)
