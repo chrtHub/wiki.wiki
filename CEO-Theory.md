@@ -21,10 +21,10 @@ The CEO has five jobs:
 * I have a pretty strong point of view about this. I think you start a company - day 1 the CEO has to do everything, know everything. I think any area of the business that you don't understand, if you're running the business, will not work well. That's been my uniform experience. There are parts of the business where I decided it's just not that important that this work A+. You know, some infrastructure kind of thing, some sort of just transactional aspect of the business, it's like "look, let's get it so it runs okay, but we don't have to be A+ in that area". In those areas, it's okay for me not to understand as much, but I have to say whenever it's turned out years later that I go in and realize that piece of the business is really holding us up, and I go and I look at it, it's like, "oh my gosh, I should have understood this earlier, it really went way off track because I didn't understand it, I couldn't provide leadership for it, the people who were working on it didn't realize that I cared about it, etc., etc., etc.". I would say that it's really important actually for people leading companies to understand as much as possible about what's going on in them. ([source](https://www.youtube.com/live/vnX250WZZdU?si=zXCFFF55WQsI5gBL&t=3936))
 
 ## CEO Resources
-* Ben Horowitz's [The Hard Thing About Hard Things]()
-* Andy Grove's [Only the Paranoid Survive]()
-* Andy Grove's [High Output Management]()
-* John Doerr's [Measure What Matters]()
+* Ben Horowitz's [The Hard Thing About Hard Things](https://a.co/d/1jDMfeO)
+* Andy Grove's [Only the Paranoid Survive](https://a.co/d/eCpOKfK)
+* Andy Grove's [High Output Management](https://a.co/d/jg0ljmY)
+* John Doerr's [Measure What Matters](https://a.co/d/6RZIvIl)
 * Reed Hastings
   * [Freedom & Responsibility Culture Deck v1](https://www.slideshare.net/reed2001/culture-2009)
   * [Freedom & Responsibility Culture Deck v2](https://www.slideshare.net/reed2001/culture-1798664)
