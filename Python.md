@@ -100,4 +100,17 @@ all() # checks for all `True` values, returns boolean
 ## Classes
 
 ```py
+# define
+class Car:
+    top_speed = 100
+
+    def drive(self):
+        print("I am driving, but not faster than {}mph".format(self.top_speed))
+
+
+# instantiate
+car = Car()
+
+# invoke a method
+car.drive()
 ```
