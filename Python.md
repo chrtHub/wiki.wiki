@@ -96,3 +96,8 @@ all() # checks for all `True` values, returns boolean
 'Num foo = {:^10.1f}'.format(42.12345) # center-align
 'Num foo = {:-^10.1f}'.format(42.12345) # add dasshes
 ```
+
+## Classes
+
+```py
+```
