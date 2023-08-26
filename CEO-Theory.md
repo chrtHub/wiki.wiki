@@ -8,7 +8,7 @@ The CEO has five jobs:
 * Hire and manage
 * **Make sure the entire company executes**
 
-### Ben Horowitz's CEO Questions (Founder and former CEO of Opsware and Loudcloud)
+### Ben Horowitz's CEO Questions (Founder and former CEO of Loudcloud and Opsware)
 1. Does the CEO know what to do?
 2. Can the CEO get the company to do what she knows?
 3. Did the CEO achieve the desired results against an appropriate set of objectives?
