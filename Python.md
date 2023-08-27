@@ -1,15 +1,22 @@
 # pipenv
 
+### to answer
 - how to know if there's a virtual environment for the current dir? 
 - can all virtual environments be listed somehow? 
 - does pipenv produce a Pipfile and a Pipfile.lock?
 - how does pipenv interact with docker? 
+- add commands from cheat sheet
 
+### reference
 - `pipenv shell` - enter virtual environment
 - `python` - enter python shell
 - `quit()` - exit python shell
 - `exit` - exit virtual environment
-- [pipenv cheatsheet](https://gist.github.com/bradtraversy/c70a93d6536ed63786c434707b898d55)
+- `pipenv install camelcase` - install 'camelcase' from pypi, add it to Pipfile
+- `pipenv uninstall camelcase` - unintsall 'camelcase'
+- `pipenv install nose --dev` - install 'nose' as dev package
+- `pipenv install -r ./requirements.txt` - install packages from 'requirements.txt'
+
 
 ```sh
 # check path
@@ -18,13 +25,6 @@ import sys
 sys.executable # '/Users/aaroncarver/.local/share/virtualenvs/python-KrMItxyN/bin/python3'
 quit()
 ```
-
-# Packages
-
-- `pipenv install camelcase` - install 'camelcase' from pypi, add it to Pipfile
-- `pipenv uninstall camelcase` - unintsall 'camelcase'
-- `pipenv install nose --dev` - install 'nose' as dev package
-- `pipenv install -r ./requirements.txt` - install packages from 'requirements.txt'
 
 ```txt
 <!-- example requirements.txt -->
