@@ -4,6 +4,7 @@
 - how to know if there's a virtual environment for the current dir? 
 - can all virtual environments be listed somehow? 
 - does pipenv produce a Pipfile and a Pipfile.lock?
+- Pipfile vs. requirements.txt?
 - how does pipenv interact with docker? 
 - add commands from cheat sheet
 
