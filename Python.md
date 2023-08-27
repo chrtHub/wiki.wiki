@@ -1,4 +1,9 @@
-# Virtual Environment and Python Shell
+# pipenv
+
+- how to know if there's a virtual environment for the current dir? 
+- can all virtual environments be listed somehow? 
+- does pipenv produce a Pipfile and a Pipfile.lock?
+- how does pipenv interact with docker? 
 
 - `pipenv shell` - enter virtual environment
 - `python` - enter python shell
