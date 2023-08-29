@@ -3,6 +3,7 @@
 - [Docs](https://pipenv.pypa.io/en/latest/)
 - [CLI reference](https://pipenv.pypa.io/en/latest/cli/)
 - [pipenv for Docker Containers](https://pipenv.pypa.io/en/latest/docker/)
+  - [demo, untested](https://www.youtube.com/watch?v=X0KQvK6kAW4&ab_channel=JonathanMeier)
 
 ### notes
 - Pipfile marks the root dir of a pipenv shell
