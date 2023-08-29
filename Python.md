@@ -15,6 +15,8 @@
 - `pipenv install -r ./requirements.txt` - install all packages from 'requirements.txt'
 
 ### other
+- `pipenv shell` - runs shell if Pipfile present in dir, otherwise spawns new venv and Pipfile
+- `deactivate` - exits shell
 ```sh
 # check path
 python
