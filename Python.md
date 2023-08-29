@@ -1,22 +1,19 @@
-# pipenv
+## pipenv
 
 - [Docs](https://pipenv.pypa.io/en/latest/)
 - [CLI reference](https://pipenv.pypa.io/en/latest/cli/)
 
+### notes
 - Pipfile marks the root dir of a pipenv shell
   - sets dependencies and python version
 
-### reference
-- `pipenv shell` - enter virtual environment
-- `python` - enter python shell
-- `quit()` - exit python shell
-- `exit` - exit virtual environment
+### packages
 - `pipenv install camelcase` - install 'camelcase' from pypi, add it to Pipfile
 - `pipenv uninstall camelcase` - unintsall 'camelcase'
 - `pipenv install nose --dev` - install 'nose' as dev package
-- `pipenv install -r ./requirements.txt` - install packages from 'requirements.txt'
+- `pipenv install -r ./requirements.txt` - install all packages from 'requirements.txt'
 
-
+### other
 ```sh
 # check path
 python
@@ -25,24 +22,14 @@ sys.executable # '/Users/aaroncarver/.local/share/virtualenvs/python-KrMItxyN/bi
 quit()
 ```
 
-```txt
-<!-- example requirements.txt -->
+## python
 
-Django==2.2.13
-Pillow==6.2.0
-psycopg2==2.7.5
-psycopg2-binary==2.7.5
-pytz==2018.5
-```
-
-# Variable names use snake_case
+### Variable names use snake_case
 
 - snake_case_is_standard_for_multi-word_variable_names
 - for numbers, too: 1_000_000
 
-# Python Iterable Data Structures - List, Tuple, Dictionary, Set
-
-## List
+### List
 
 ```py
 foo_list = [1, 2, 3, 'example', 3.132, [4, 5, 6]]
@@ -52,7 +39,7 @@ foo_list = [1, 2, 3, 'example', 3.132, [4, 5, 6]]
 - order is preserved, can access elements by their index
 - mutable
 
-## Tuple
+### Tuple
 
 ```py
 foo_tuple = (1, 2, 3, 'example', 3.132, (4, 5, 6))
@@ -60,7 +47,7 @@ foo_tuple = (1, 2, 3, 'example', 3.132, (4, 5, 6))
 
 - immutable List
 
-## Set
+### Set
 
 ```py
 foo_set = {1, 2, 3, 'example', 3.132, (4, 5, 6)}
@@ -70,7 +57,7 @@ foo_set = {1, 2, 3, 'example', 3.132, (4, 5, 6)}
 - unique elements (removes duplicates)
 - mutable
 
-## Dictionary
+### Dictionary
 
 ```py
 foo_dict = {'apple': 1, 'banana': 2, 'orange': 3}
@@ -80,14 +67,14 @@ foo_dict = {'apple': 1, 'banana': 2, 'orange': 3}
 - key-value pairs - immutable keys (strings, numbers, or tuples), values can be any type
 - mutable
 
-# Some useful functions
+### Some useful functions
 
 ```py
 any() # check for a single `True` value, returns boolean
 all() # checks for all `True` values, returns boolean
 ```
 
-# Formatting strings
+### Formatting strings
 
 - [Format Specification mini-language](https://docs.python.org/3/library/string.html#format-specification-mini-language)
 
@@ -101,7 +88,7 @@ all() # checks for all `True` values, returns boolean
 'Num foo = {:-^10.1f}'.format(42.12345) # add dasshes
 ```
 
-## Classes
+### Classes
 
 ```py
 # define
