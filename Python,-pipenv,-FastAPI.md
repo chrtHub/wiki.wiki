@@ -10,6 +10,7 @@
   - the Pipfile contains the dependencies, their download source, and the python version
 - Each Pipfile has a corresponding folder, based on the filepath, usually stored in: `~/.local/share/virtualenvs`
   - to remove that, either run `pipenv --rm` from the dir with the Pipefile, or delete both the Pipfile and its folder inside `~/.local/share/virtualenvs`
+- run `pipenv run pip show pydantic` to see the specific version installed when a package, such as `pydantic`, has a range in the Pipfile 
 
 ### packages
 - `pipenv install camelcase` - install 'camelcase' from pypi, add it to Pipfile
