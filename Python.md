@@ -1,5 +1,8 @@
 # pipenv
 
+- [Docs](https://pipenv.pypa.io/en/latest/)
+- [CLI reference](https://pipenv.pypa.io/en/latest/cli/)
+
 - Pipfile marks the root dir of a pipenv shell
   - sets dependencies and python version
 
