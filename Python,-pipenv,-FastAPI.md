@@ -28,6 +28,9 @@ sys.executable # '/Users/aaroncarver/.local/share/virtualenvs/python-KrMItxyN/bi
 quit()
 ```
 
+# tooling
+- [pydantic](https://docs.pydantic.dev/latest/) data validation
+
 # FastAPI
 - https://fastapi.tiangolo.com/deployment/docker/
 
