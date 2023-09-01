@@ -3,7 +3,7 @@
 ### Getting Started
 
 - [FastAPI official tutorial](https://fastapi.tiangolo.com/tutorial/) - probably the best way to get started. The docs are amazing. 
-- [How to Use FastAPI](https://www.youtube.com/watch?v=SORiTsvnU28)
+- [How to Use FastAPI](https://www.youtube.com/watch?v=SORiTsvnU28) by ArjanCodes
 - [FastAPI - The Complete Course](https://www.udemy.com/course/fastapi-the-complete-course/) - mediocre course, but plenty good to understand the basics
 
 ### Good Videos with FastAPI's creator, Sebastián Ramírez
