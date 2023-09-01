@@ -32,7 +32,12 @@ quit()
 
 # FastAPI
 
+- [Python Types Intro](https://fastapi.tiangolo.com/python-types/) ("type annotations", "type hints")
+
 ### Internal Tooling
+- [ASGI](https://asgi.readthedocs.io/en/latest/)
+- [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
+- [Starlette](https://www.starlette.io/) - ASGI framework
 - pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
 
 ### Development
