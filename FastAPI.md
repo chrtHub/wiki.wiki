@@ -11,7 +11,7 @@
 - [SQLModel: The New ORM for FastAPI and Beyond](https://www.youtube.com/watch?v=BTCtKWpNoRI) by Sebastián Ramírez with Talk Python Podcast
 - [FastAPI for Machine Learning: Live coding an ML web application](https://www.youtube.com/watch?v=_BZGtifh_gw) by Sebastián Ramírez a/k/a Tiangolo with Deeplearning.ai
   - [repo](https://github.com/FourthBrain/FastAPI-for-Machine-Learning-Live-Demo)
-- (to watch) [Build an AI app with FastAPI and Docker](https://www.youtube.com/watch?v=iqrS7Q174Ac) by Sebastián Ramírez with Patrick Loeber
+- [Build an AI app with FastAPI and Docker](https://www.youtube.com/watch?v=iqrS7Q174Ac) by Sebastián Ramírez with Patrick Loeber
 
 ### Internal Tooling
 - [ASGI](https://asgi.readthedocs.io/en/latest/)
