@@ -21,6 +21,7 @@
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
 - `exit` - exit shell
+- `pipenv --rm` - remove a virtualenv
 ```sh
 # check path
 python
@@ -33,7 +34,20 @@ quit()
 - [pydantic](https://docs.pydantic.dev/latest/) data validation
 
 # FastAPI
+
+### Tooling
+- pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
+
+### Development
+- `uvicorn main:app --reload` - start in dev mode
+
+### Using the OpenAPI docs
+- `/docs` - standard docs
+- `/redoc` - ReDoc style docs
+
+### Production
 - https://fastapi.tiangolo.com/deployment/docker/
+
 
 # python
 
