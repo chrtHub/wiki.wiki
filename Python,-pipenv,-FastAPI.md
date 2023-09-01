@@ -30,23 +30,26 @@ sys.executable # '/Users/aaroncarver/.local/share/virtualenvs/python-KrMItxyN/bi
 quit()
 ```
 
-# tooling
-- [pydantic](https://docs.pydantic.dev/latest/) data validation
-
 # FastAPI
 
-### Tooling
+### Internal Tooling
 - pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
 
 ### Development
 - `uvicorn main:app --reload` - start in dev mode
 
-### Using the OpenAPI docs
-- `/docs` - standard docs
-- `/redoc` - ReDoc style docs
+### Package Pairings
+- SQLModel - database connector and ...
+- Alembic(?) - DB migrations
+- ODMantic - NoSQL ODM
 
 ### Production
 - https://fastapi.tiangolo.com/deployment/docker/
+
+### OpenAPI spec --> docs + code gen
+- `/docs` - standard docs
+- `/redoc` - ReDoc style docs
+- code gen tooling?
 
 
 # python
