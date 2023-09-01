@@ -41,6 +41,23 @@ quit()
 - `uvicorn main:app --reload` - start in dev mode
 
 ### Types
+- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
+  - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
+  - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
+```py
+# Python 3.10 and up: union of types
+def say_hi(name: str | None):
+    print(f"Hey {name}!")
+
+# and for instances of a class
+class Person:
+    def __init__(self, name: str):
+        self.name = name
+
+
+def get_person_name(one_person: Person):
+    return one_person.name
+```
 - pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
 ```py
 from datetime import datetime
@@ -66,24 +83,17 @@ print(user)
 print(user.id)
 # > 123
 ```
-- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints
-- [Python Types Intro](https://fastapi.tiangolo.com/python-types/) ("type annotations", "type hints")
+- Annotated types
 ```py
-# Python 3.10 and up: union of types
-def say_hi(name: str | None):
-    print(f"Hey {name}!")
-
-# and for instances of a class
-class Person:
-    def __init__(self, name: str):
-        self.name = name
+from typing import Annotated
 
 
-def get_person_name(one_person: Person):
-    return one_person.name
+def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
+    return f"Hello {name}"
 ```
 
 ### Package Pairings
+- [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
 - SQLModel - database connector and ...
 - Alembic(?) - DB migrations
 - ODMantic - NoSQL ODM
