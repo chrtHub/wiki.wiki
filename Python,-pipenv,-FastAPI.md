@@ -34,7 +34,11 @@ quit()
 
 - Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints
 - [Python Types Intro](https://fastapi.tiangolo.com/python-types/) ("type annotations", "type hints")
-
+```py
+# Python 3.10 and up: union of types
+def say_hi(name: str | None):
+    print(f"Hey {name}!")
+```
 
 ### Internal Tooling
 - [ASGI](https://asgi.readthedocs.io/en/latest/)
