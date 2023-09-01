@@ -15,7 +15,7 @@
   - [repo](https://github.com/patrickloeber/docker-fastapi-ml/tree/main)
 
 ### Internal Tooling
-- [ASGI](https://asgi.readthedocs.io/en/latest/)
+- [ASGI](https://asgi.readthedocs.io/en/latest/) - specification for async-capable interface between network protocol servers and Python applications
 - [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
 - [Starlette](https://www.starlette.io/) - ASGI framework
 - [Pydantic](https://docs.pydantic.dev/latest/) - data validation framework (types framework)
