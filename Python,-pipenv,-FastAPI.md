@@ -38,6 +38,15 @@ quit()
 # Python 3.10 and up: union of types
 def say_hi(name: str | None):
     print(f"Hey {name}!")
+
+# and for instances of a class
+class Person:
+    def __init__(self, name: str):
+        self.name = name
+
+
+def get_person_name(one_person: Person):
+    return one_person.name
 ```
 
 ### Internal Tooling
