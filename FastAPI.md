@@ -1,0 +1,77 @@
+# FastAPI
+
+### Internal Tooling
+- [ASGI](https://asgi.readthedocs.io/en/latest/)
+- [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
+- [Starlette](https://www.starlette.io/) - ASGI framework
+
+### Development
+- `uvicorn main:app --reload` - start in dev mode
+
+### Types
+- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
+  - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
+  - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
+```py
+# Python 3.10 and up: union of types
+def say_hi(name: str | None):
+    print(f"Hey {name}!")
+
+# and for instances of a class
+class Person:
+    def __init__(self, name: str):
+        self.name = name
+
+
+def get_person_name(one_person: Person):
+    return one_person.name
+```
+- pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
+```py
+from datetime import datetime
+
+from pydantic import BaseModel
+
+
+class User(BaseModel):
+    id: int
+    name = "John Doe"
+    signup_ts: datetime | None = None
+    friends: list[int] = []
+
+
+external_data = {
+    "id": "123",
+    "signup_ts": "2017-06-01 12:22",
+    "friends": [1, "2", b"3"],
+}
+user = User(**external_data)
+print(user)
+# > User id=123 name='John Doe' signup_ts=datetime.datetime(2017, 6, 1, 12, 22) friends=[1, 2, 3]
+print(user.id)
+# > 123
+```
+- Annotated types
+```py
+from typing import Annotated
+
+
+def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
+    return f"Hello {name}"
+```
+
+### Package Pairings
+- [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
+- SQLModel - database connector and ...
+- Alembic(?) - DB migrations
+- ODMantic - NoSQL ODM
+
+### Production
+- https://fastapi.tiangolo.com/deployment/docker/
+
+### OpenAPI spec --> docs + code gen
+- [OpenAPI spec](https://github.com/OAI/OpenAPI-Specification)
+- `/openapi.json` - spec file
+- `/docs` - standard docs
+- `/redoc` - ReDoc style docs
+- code gen tooling?
