@@ -32,7 +32,9 @@ quit()
 
 # FastAPI
 
+- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints
 - [Python Types Intro](https://fastapi.tiangolo.com/python-types/) ("type annotations", "type hints")
+
 
 ### Internal Tooling
 - [ASGI](https://asgi.readthedocs.io/en/latest/)
