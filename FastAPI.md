@@ -1,13 +1,16 @@
 # FastAPI
 
-### Nice videos
+### Getting Started
+
+- [FastAPI official tutorial](https://fastapi.tiangolo.com/tutorial/) - probably the best way to get started. The docs are amazing. 
+- (to watch) [FastAPI Course for Beginners](https://www.youtube.com/watch?v=tLKKmouUams) by freeCodeCamp.org
+- (to watch) [Python FastAPI Tutorial](https://www.youtube.com/watch?v=-ykeT6kk4bk) by Tech With Tim
+- [FastAPI - The Complete Course](https://www.udemy.com/course/fastapi-the-complete-course/) - mediocre course, but plenty good to understand the basics
+
+### Good Videos with FastAPI's creator, Sebastián Ramírez
 - [SQLModel: The New ORM for FastAPI and Beyond](https://www.youtube.com/watch?v=BTCtKWpNoRI) by Sebastián Ramírez with Talk Python Podcast
 - [FastAPI for Machine Learning: Live coding an ML web application](https://www.youtube.com/watch?v=_BZGtifh_gw) by Sebastián Ramírez a/k/a Tiangolo with Deeplearning.ai
   - [repo](https://github.com/FourthBrain/FastAPI-for-Machine-Learning-Live-Demo)
-
-### other
-- (to watch) [FastAPI Course for Beginners](https://www.youtube.com/watch?v=tLKKmouUams) by freeCodeCamp.org
-- (to watch) [Python FastAPI Tutorial](https://www.youtube.com/watch?v=-ykeT6kk4bk) by Tech With Tim
 - (to watch) [Build an AI app with FastAPI and Docker](https://www.youtube.com/watch?v=iqrS7Q174Ac) by Sebastián Ramírez with Patrick Loeber
 
 ### Internal Tooling
