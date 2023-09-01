@@ -1,4 +1,4 @@
-# pipenv
+# Pipenv
 
 - [Docs](https://pipenv.pypa.io/en/latest/)
 - [CLI reference](https://pipenv.pypa.io/en/latest/cli/)
@@ -52,62 +52,44 @@ quit()
 - code gen tooling?
 
 
-# python
+# Python
 
-### Variable names use snake_case
-
-- snake_case_is_standard_for_multi-word_variable_names
-- for numbers, too: 1_000_000
-
-### List
-
+- Variable names use snake_case
+  - snake_case_is_standard_for_multi-word_variable_names
+  - for numbers, too: 1_000_000
+- List
+  - can store elements of any data type
+  - order is preserved, can access elements by their index
+  - mutable
 ```py
 foo_list = [1, 2, 3, 'example', 3.132, [4, 5, 6]]
 ```
-
-- can store elements of any data type
-- order is preserved, can access elements by their index
-- mutable
-
-### Tuple
-
+- Tuple
 ```py
 foo_tuple = (1, 2, 3, 'example', 3.132, (4, 5, 6))
 ```
-
-- immutable List
-
-### Set
-
+  - immutable List
+- Set
+  - unordered, cannot be indexed
+  - unique elements (removes duplicates)
+  - mutable
 ```py
 foo_set = {1, 2, 3, 'example', 3.132, (4, 5, 6)}
 ```
-
-- unordered, cannot be indexed
-- unique elements (removes duplicates)
-- mutable
-
-### Dictionary
-
+- Dictionary
+  - unordered, but can access values by their keys
+  - key-value pairs - immutable keys (strings, numbers, or tuples), values can be any type
+  - mutable
 ```py
 foo_dict = {'apple': 1, 'banana': 2, 'orange': 3}
 ```
-
-- unordered, but can access values by their keys
-- key-value pairs - immutable keys (strings, numbers, or tuples), values can be any type
-- mutable
-
-### Some useful functions
-
+- Some useful functions
 ```py
 any() # check for a single `True` value, returns boolean
 all() # checks for all `True` values, returns boolean
 ```
-
-### Formatting strings
-
-- [Format Specification mini-language](https://docs.python.org/3/library/string.html#format-specification-mini-language)
-
+- Formatting strings
+  - [Format Specification mini-language](https://docs.python.org/3/library/string.html#format-specification-mini-language)
 ```py
 'String with variables like {} and {}'.format('foo', 42)
 'String with variables like {0} and {1}'.format('foo', 42)
@@ -117,9 +99,7 @@ all() # checks for all `True` values, returns boolean
 'Num foo = {:^10.1f}'.format(42.12345) # center-align
 'Num foo = {:-^10.1f}'.format(42.12345) # add dasshes
 ```
-
-### Classes
-
+- Classes
 ```py
 # define
 class Car:
