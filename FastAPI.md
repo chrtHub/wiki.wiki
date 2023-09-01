@@ -18,6 +18,7 @@
 - [ASGI](https://asgi.readthedocs.io/en/latest/)
 - [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
 - [Starlette](https://www.starlette.io/) - ASGI framework
+- [Pydantic](https://docs.pydantic.dev/latest/) - data validation framework (types framework)
 
 ### Development
 - `uvicorn main:app --reload` - start in dev mode
@@ -40,7 +41,7 @@ class Person:
 def get_person_name(one_person: Person):
     return one_person.name
 ```
-- pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
+- Pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
 ```py
 from datetime import datetime
 
