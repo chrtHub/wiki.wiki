@@ -102,6 +102,7 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
 - https://fastapi.tiangolo.com/deployment/docker/
 
 ### OpenAPI spec --> docs + code gen
+- [OpenAPI spec](https://github.com/OAI/OpenAPI-Specification)
 - `/docs` - standard docs
 - `/redoc` - ReDoc style docs
 - code gen tooling?
