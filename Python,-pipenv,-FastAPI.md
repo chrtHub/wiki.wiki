@@ -32,6 +32,40 @@ quit()
 
 # FastAPI
 
+### Internal Tooling
+- [ASGI](https://asgi.readthedocs.io/en/latest/)
+- [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
+- [Starlette](https://www.starlette.io/) - ASGI framework
+
+### Development
+- `uvicorn main:app --reload` - start in dev mode
+
+### Types
+- pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
+```py
+from datetime import datetime
+
+from pydantic import BaseModel
+
+
+class User(BaseModel):
+    id: int
+    name = "John Doe"
+    signup_ts: datetime | None = None
+    friends: list[int] = []
+
+
+external_data = {
+    "id": "123",
+    "signup_ts": "2017-06-01 12:22",
+    "friends": [1, "2", b"3"],
+}
+user = User(**external_data)
+print(user)
+# > User id=123 name='John Doe' signup_ts=datetime.datetime(2017, 6, 1, 12, 22) friends=[1, 2, 3]
+print(user.id)
+# > 123
+```
 - Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints
 - [Python Types Intro](https://fastapi.tiangolo.com/python-types/) ("type annotations", "type hints")
 ```py
@@ -48,15 +82,6 @@ class Person:
 def get_person_name(one_person: Person):
     return one_person.name
 ```
-
-### Internal Tooling
-- [ASGI](https://asgi.readthedocs.io/en/latest/)
-- [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
-- [Starlette](https://www.starlette.io/) - ASGI framework
-- pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
-
-### Development
-- `uvicorn main:app --reload` - start in dev mode
 
 ### Package Pairings
 - SQLModel - database connector and ...
