@@ -30,7 +30,15 @@ sys.executable # '/Users/aaroncarver/.local/share/virtualenvs/python-KrMItxyN/bi
 quit()
 ```
 
+# PyPI 
 
+### Development
+* [mypy](https://pypi.org/project/mypy/) - static type checker
+* [ruff](https://pypi.org/project/ruff/) - linting
+* [black](https://pypi.org/project/black/) - code formatter
+
+### Machine Learning
+* [ipykernel](https://pypi.org/project/ipykernel/) - IPython kernel for Jupyter
 
 # Python
 
