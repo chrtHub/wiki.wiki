@@ -85,6 +85,7 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
 
 ### OpenAPI spec --> docs + code gen
 - [OpenAPI spec](https://github.com/OAI/OpenAPI-Specification)
+- [OpenAPI validator](https://validator.swagger.io/)
 - `/openapi.json` - spec file
 - `/docs` - standard docs
 - `/redoc` - ReDoc style docs
