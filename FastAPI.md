@@ -49,7 +49,7 @@
 - `/redoc` - ReDoc style docs
 - code gen tooling?
 
-## Types
+## Types (to be updated)
 - Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
   - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
   - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
@@ -101,3 +101,4 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
     return f"Hello {name}"
 ```
 
+## Params (to rewrite)
