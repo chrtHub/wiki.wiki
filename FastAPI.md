@@ -107,12 +107,15 @@ app = FastAPI()
 
 
 # path params (e.g. item_id)
-# query - singular types including unions (e.g. q)
+# query - singular types including unions (e.g. q and p)
+## Note: Using Annotated is recommended instead of the default value in function parameters
 # body - pydantic models (e.g. item)
 @app.put("/items/{item_id}")
-async def create_item(item_id: int, item: Item, q: str | None = None):
+async def create_item(item_id: int, q: str | None = None, p: Annotated[str, Query()] = "rick", item: Item):
     result = {"item_id": item_id, **item.dict()}
     if q:
         result.update({"q": q})
     return result
 ```
+
+
