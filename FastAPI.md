@@ -17,6 +17,7 @@
 - [ASGI](https://asgi.readthedocs.io/en/latest/) - specification for async-capable interface between network protocol servers and Python applications
 - [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
 - [Starlette](https://www.starlette.io/) - ASGI framework
+  - Test client: [HTTPX](https://www.python-httpx.org/) - HTTP client for Python
 - [Pydantic](https://docs.pydantic.dev/latest/) - data validation framework (types framework)
 
 ### Development
@@ -75,10 +76,20 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
 ```
 
 ### Package Pairings
+
+#### Dev Tools
 - [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
+
+#### Database
 - SQLModel - database connector and ...
 - Alembic(?) - DB migrations
 - ODMantic - NoSQL ODM
+
+#### Testing
+- [pytest](https://docs.pytest.org/)
+
+#### Other
+- [Celery](https://docs.celeryq.dev/en/stable/) - distributed task queue
 
 ### Production
 - https://fastapi.tiangolo.com/deployment/docker/
