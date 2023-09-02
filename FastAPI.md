@@ -1,7 +1,6 @@
-# FastAPI
+## Getting Started
 
-### Getting Started
-
+### Tutorials
 - [FastAPI official tutorial](https://fastapi.tiangolo.com/tutorial/) - probably the best way to get started. The docs are amazing. 
 - [How to Use FastAPI](https://www.youtube.com/watch?v=SORiTsvnU28) by ArjanCodes
 - [FastAPI - The Complete Course](https://www.udemy.com/course/fastapi-the-complete-course/) - mediocre course, but plenty good to understand the basics
@@ -13,17 +12,44 @@
 - [Build an AI app with FastAPI and Docker](https://www.youtube.com/watch?v=iqrS7Q174Ac) by Sebastián Ramírez with Patrick Loeber
   - [repo](https://github.com/patrickloeber/docker-fastapi-ml/tree/main)
 
-### Internal Tooling
+## Internal Tooling
 - [ASGI](https://asgi.readthedocs.io/en/latest/) - specification for async-capable interface between network protocol servers and Python applications
 - [uvicorn](https://www.uvicorn.org/) - ASGI web server for Python
 - [Starlette](https://www.starlette.io/) - ASGI framework
   - Test client: [HTTPX](https://www.python-httpx.org/) - HTTP client for Python
 - [Pydantic](https://docs.pydantic.dev/latest/) - data validation framework (types framework)
 
-### Development
+## Development Mode
 - `uvicorn main:app --reload` - start in dev mode
 
-### Types
+## Package Pairings
+
+### Dev Tools
+- [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
+
+### Database
+- SQLModel - database connector and ...
+- Alembic(?) - DB migrations
+- ODMantic - NoSQL ODM
+
+### Testing
+- [pytest](https://docs.pytest.org/)
+
+### Other
+- [Celery](https://docs.celeryq.dev/en/stable/) - distributed task queue
+
+## Production
+- https://fastapi.tiangolo.com/deployment/docker/
+
+## OpenAPI spec --> docs + code gen
+- [OpenAPI spec](https://github.com/OAI/OpenAPI-Specification)
+- [OpenAPI validator](https://validator.swagger.io/)
+- `/openapi.json` - spec file
+- `/docs` - standard docs
+- `/redoc` - ReDoc style docs
+- code gen tooling?
+
+## Types
 - Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
   - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
   - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
@@ -75,34 +101,8 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
     return f"Hello {name}"
 ```
 
-### Package Pairings
-
-#### Dev Tools
-- [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
-
-#### Database
-- SQLModel - database connector and ...
-- Alembic(?) - DB migrations
-- ODMantic - NoSQL ODM
-
-#### Testing
-- [pytest](https://docs.pytest.org/)
-
-#### Other
-- [Celery](https://docs.celeryq.dev/en/stable/) - distributed task queue
-
-### Production
-- https://fastapi.tiangolo.com/deployment/docker/
-
-### OpenAPI spec --> docs + code gen
-- [OpenAPI spec](https://github.com/OAI/OpenAPI-Specification)
-- [OpenAPI validator](https://validator.swagger.io/)
-- `/openapi.json` - spec file
-- `/docs` - standard docs
-- `/redoc` - ReDoc style docs
-- code gen tooling?
-
 ## Path params
+
 ```py
 from fastapi import FastAPI
 from pydantic import BaseModel
