@@ -101,33 +101,3 @@ def say_hello(name: Annotated[str, "this is just metadata"]) -> str:
     return f"Hello {name}"
 ```
 
-## Path params
-
-```py
-from fastapi import FastAPI
-from pydantic import BaseModel
-
-
-class Item(BaseModel):
-    name: str
-    description: str | None = None
-    price: float
-    tax: float | None = None
-
-
-app = FastAPI()
-
-
-# path params (e.g. item_id)
-# query - singular types including unions (e.g. q and p)
-## Note: Using Annotated is recommended instead of the default value in function parameters
-# body - pydantic models (e.g. item)
-@app.put("/items/{item_id}")
-async def create_item(item_id: int, q: str | None = None, p: Annotated[str, Query()] = "rick", item: Item):
-    result = {"item_id": item_id, **item.dict()}
-    if q:
-        result.update({"q": q})
-    return result
-```
-
-
