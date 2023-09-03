@@ -25,6 +25,10 @@
 ```sh
 pipenv requirements > requirements.txt
 ```
+- Docker multi-stage build
+```Dockerfile
+# TODO
+```
 
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
