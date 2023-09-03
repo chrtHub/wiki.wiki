@@ -17,7 +17,7 @@
 - `pipenv uninstall camelcase` - unintsall 'camelcase'
 - `pipenv install nose --dev` - install 'nose' as dev package
 - `pipenv install -r ./requirements.txt` - install all packages from 'requirements.txt'
-
+- `pipenv update` - after updating the Pipfile (e.g. to pin a package version), update the dependencies and Pipfile.lock 
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
 - `exit` - exit shell
