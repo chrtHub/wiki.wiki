@@ -21,7 +21,10 @@
 - `pipenv graph` - see the installed dependency versions and dependency graph
 
 ### Deployment
-- `pipenv requirements > requirements.txt` - [generating a `requirements.txt` file](https://pipenv.pypa.io/en/latest/advanced/#generating-a-requirements-txt)
+- [generate a `requirements.txt` file](https://pipenv.pypa.io/en/latest/advanced/#generating-a-requirements-txt)
+```sh
+pipenv requirements > requirements.txt
+```
 
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
