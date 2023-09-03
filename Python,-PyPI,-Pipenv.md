@@ -13,6 +13,8 @@
 - run `pipenv run pip show pydantic` to see the specific version installed when a package, such as `pydantic`, has a range in the Pipfile 
 
 ### packages
+- `pipenv install` - install all packages from Pipfile and update Pipfile.lock
+- `pipenv sync` - install all packages as specified in the Pipfile.lock, without modifying the Pipfile.lock
 - `pipenv install camelcase` - install 'camelcase' from pypi, add it to Pipfile
 - `pipenv uninstall camelcase` - unintsall 'camelcase'
 - `pipenv install nose --dev` - install 'nose' as dev package
@@ -25,7 +27,7 @@
 ```sh
 pipenv requirements > requirements.txt
 ```
-- Docker multi-stage build
+- [Docker multi-stage build](https://docs.docker.com/build/building/multi-stage/)
 ```Dockerfile
 # TODO
 ```
