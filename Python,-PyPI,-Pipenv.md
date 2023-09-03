@@ -20,6 +20,9 @@
 - `pipenv update` - after updating the Pipfile (e.g. to pin a package version), update the dependencies and Pipfile.lock 
 - `pipenv graph` - see the installed dependency versions and dependency graph
 
+### Deployment
+- `pipenv requirements > requirements.txt` - [generating a `requirements.txt` file](https://pipenv.pypa.io/en/latest/advanced/#generating-a-requirements-txt)
+
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
 - `exit` - exit shell
