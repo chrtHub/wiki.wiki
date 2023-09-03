@@ -119,4 +119,4 @@ docker compose version
 * <<>>
 
 # EKS
-* <<>>
+* https://aws.github.io/aws-eks-best-practices/
