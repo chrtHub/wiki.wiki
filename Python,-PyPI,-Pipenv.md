@@ -23,14 +23,30 @@
 - `pipenv graph` - see the installed dependency versions and dependency graph
 
 ### Deployment
-- [generate a `requirements.txt` file](https://pipenv.pypa.io/en/latest/advanced/#generating-a-requirements-txt)
+#### Generate a `requirements.txt` file](https://pipenv.pypa.io/en/latest/advanced/#generating-a-requirements-txt)
+
 ```sh
+# if no Pipfile.lock has been created yet, create one:
+pipenv lock
+```
+
+```sh
+# transfer (prod only) Pipfile.lock dependencies to requirements.txt
 pipenv requirements > requirements.txt
 ```
-- [Docker multi-stage build](https://docs.docker.com/build/building/multi-stage/)
-```Dockerfile
-# TODO
+
+```sh
+# or include dev dependencies too
+pipenv requirements --dev > requirements.txt
 ```
+
+```sh
+# the equivalent for dev dependencies only
+pipenv requirements --dev-only > requirements.txt
+```
+
+####  [Docker multi-stage build](https://docs.docker.com/build/building/multi-stage/)
+- [FastAPI Docker image using Poetry package manager for Python](https://fastapi.tiangolo.com/deployment/docker/#docker-image-with-poetry)
 
 ### other
 - `pipenv shell` - run shell if Pipfile present in dir, otherwise spawn new venv and Pipfile
