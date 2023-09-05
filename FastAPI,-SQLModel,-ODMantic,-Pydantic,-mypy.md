@@ -1,4 +1,4 @@
-## Getting Started
+# FastAPI
 
 ### Tutorials
 - [FastAPI official tutorial](https://fastapi.tiangolo.com/tutorial/) - probably the best way to get started. The docs are amazing. 
@@ -23,14 +23,7 @@
 - `uvicorn main:app --reload` - start in dev mode
 
 ## Package Pairings
-
-### Dev Tools
-- [mypy](https://mypy.readthedocs.io/en/latest/index.html) - static type checker
-
-### Database
-- SQLModel - database connector and ...
-- Alembic(?) - DB migrations
-- ODMantic - NoSQL ODM
+- ...
 
 ### Testing
 - [pytest](https://docs.pytest.org/)
@@ -49,24 +42,13 @@
 - `/redoc` - ReDoc style docs
 - code gen tooling?
 
-## Types (to be updated)
-- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
-  - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
-  - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
-```py
-# Python 3.10 and up: union of types
-def say_hi(name: str | None):
-    print(f"Hey {name}!")
 
-# and for instances of a class
-class Person:
-    def __init__(self, name: str):
-        self.name = name
+# SQLModel - SQL ORM
+- Alembic(?) - DB migrations
 
+# ODMantic - NoSQL ODM
 
-def get_person_name(one_person: Person):
-    return one_person.name
-```
+# Pydantic 
 - Pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
 ```py
 from datetime import datetime
@@ -92,6 +74,31 @@ print(user)
 print(user.id)
 # > 123
 ```
+
+# mypy - static type checker
+- [mypy](https://mypy.readthedocs.io/en/latest/index.html)
+
+
+
+## Types (to be updated)
+- Python [typing module](https://docs.python.org/3/library/typing.html) - support for type hints (a/k/a type annotations)
+  - mypy type hints [cheat sheet](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
+  - [Python Types Intro](https://fastapi.tiangolo.com/python-types/)
+```py
+# Python 3.10 and up: union of types
+def say_hi(name: str | None):
+    print(f"Hey {name}!")
+
+# and for instances of a class
+class Person:
+    def __init__(self, name: str):
+        self.name = name
+
+
+def get_person_name(one_person: Person):
+    return one_person.name
+```
+
 - Annotated types
 ```py
 from typing import Annotated
