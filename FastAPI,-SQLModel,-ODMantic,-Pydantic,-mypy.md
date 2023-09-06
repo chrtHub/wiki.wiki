@@ -46,6 +46,7 @@
 
 
 # SQLModel - SQL ORM
+- [Docs](https://sqlmodel.tiangolo.com/)
 - Alembic(?) - DB migrations
 
 # ODMantic - NoSQL ODM
