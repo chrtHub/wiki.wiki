@@ -72,11 +72,31 @@ open ~/.aws/config
 - [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
 - [PyPI](https://pypi.org/project/boto3/)
 
-### Configuration & Credentials
-- Configuration 
- - ...
-- Credentials via AWS IAM Identity Center - [docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#aws-iam-identity-center)
-  - [GitHub issue](https://github.com/aws/aws-cli/issues/6316)
+### Use
+0. Set up AWS CLI v2 with SSO credentials as described above
+1. Run a virtual environment via `pipenv shell` then run python shell via `python`
+```sh
+ ~/Repos/MonjoInc/fastapi-01   main  pipenv shell
+Launching subshell in virtual environment...
+ . /Users/aaroncarver/.local/share/virtualenvs/fastapi-01-SDFK3o6E/bin/activate
+ ~/Repos/MonjoInc/fastapi-01   main   . /Users/aaroncarver/.local/share/virtualenvs/fastapi-01-SDFK3o6E/bin/activat
+e
+(fastapi-01)  ~/Repos/MonjoInc/fastapi-01   main  python
+Python 3.11.5 (v3.11.5:cce6ba91b3, Aug 24 2023, 10:50:31) [Clang 13.0.0 (clang-1300.0.29.30)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+2. Run the following in the python shell:
+```
+import boto3
+s3 = boto3.resource('s3')
+for bucket in s3.buckets.all():
+  print(bucket.name)
+```
+3. If you have S3 buckets in your account, they ought to be printed out like:
+```
+monjo-sso
+```
 
 ### Examples
 ```py
