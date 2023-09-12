@@ -50,5 +50,19 @@ open ~/.aws/config
    ```
 
 ## Boto3 (Python SDK)
-- [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html)
 
+### Docs
+- [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
+
+### Configuration
+- Credentials via AWS IAM Identity Center - [docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#aws-iam-identity-center)
+  - [GitHub issue](https://github.com/aws/aws-cli/issues/6316)
+
+### Examples
+```py
+todo
+```
+
+### More
+- [AWS Common Runtime (CRT) libraries](https://docs.aws.amazon.com/sdkref/latest/guide/common-runtime.html) - "a base library of the SDKs"
+- [botocore](https://botocore.amazonaws.com/v1/documentation/api/latest/index.html) - "a low-level interface to a growing number of Amazon Web Services. Botocore serves as the foundation for the [AWS-CLI](https://github.com/aws/aws-cli/) command line utilities."
