@@ -18,7 +18,9 @@ aws sso login
 aws sso logout
 ```
 
-### Setup using SSO
+### Setup using SSO 
+
+**AWS Docs for: [Configure the AWS CLI to use AWS IAM Identity Center](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html)**
 
 0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
