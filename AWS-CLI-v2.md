@@ -1,7 +1,23 @@
 # AWS CLI v2
+### Resources
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Installing latest version of CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-* Setup using SSO
+
+### Commands
+```
+which aws
+```
+```
+aws --version
+```
+```
+open ~/.aws/credentials
+```
+```
+open ~/.aws/config
+```
+
+### Setup using SSO
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
 3. CLI: run `aws configure sso`
@@ -31,9 +47,3 @@
    CLI default client Region [None]: us-east-01
    CLI default output format [None]: json
    ```
-* Check path and version
-  * `which aws` - show path location of aws-cli
-  * `aws --version` - show aws-cli semver version
-* View credentials and config file: 
-  * `open ~/.aws/credentials`
-  * `open ~/.aws/config`
