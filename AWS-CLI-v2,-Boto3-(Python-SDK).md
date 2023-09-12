@@ -1,9 +1,5 @@
 ## AWS CLI v2
 
-### Questions
-- In `~/.aws/config`, can `[profile aaron]` be renamed to `[default]` to prevent needing to type `--profile aaron`?
-
-
 ### Resources
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
@@ -56,6 +52,7 @@ aws sso logout
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
    ```
 8. Test it out using a command like `aws s3 ls --profile aaron`
+9 Note - a profile in `~/.aws/config` such as `[profile aaron]` can be renamed to `[default]` to prevent needing to type `--profile aaron`
 
 ### Configuration
 ```sh
