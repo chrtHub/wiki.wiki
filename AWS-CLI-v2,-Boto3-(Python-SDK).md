@@ -77,7 +77,7 @@ open ~/.aws/config
 
 ### Configuration & Credentials
 - Configuration 
-
+ - ...
 - Credentials via AWS IAM Identity Center - [docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#aws-iam-identity-center)
   - [GitHub issue](https://github.com/aws/aws-cli/issues/6316)
 
