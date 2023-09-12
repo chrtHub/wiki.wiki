@@ -1,0 +1,39 @@
+# AWS CLI v2
+* [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
+* [Installing latest version of CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+* Setup using SSO
+1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
+2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
+3. CLI: run `aws configure sso`
+4. CLI: Use the information from your SSO account to answer the CLI prompts (the SSO session name can be whatever)<br />
+   a. See more: [SSO token provider configuration](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)<br />
+   b. Example:
+
+   ```sh
+   SSO session name (Recommended): monjo-sso
+   SSO start URL [None]: https://chrtsso.awsapps.com/start#
+   SSO region [None]: us-east-1
+   SSO registration scopes [sso:account:access]:
+   Attempting to automatically open the SSO authorization page in your default browser.
+   If the browser does not open or you wish to use a different device to authorize this request,      open the following URL:
+
+   https://device.sso.us-east-1.amazonaws.com/
+
+   Then enter the code:
+
+   JTTD-DTRT
+   ```
+
+5. Browser: login using your username, password, and MFA TOTP
+6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
+7. CLI: if prompted, specify a "default client Region" and "default output format"
+   ```sh
+   CLI default client Region [None]: us-east-01
+   CLI default output format [None]: json
+   ```
+* Check path and version
+  * `which aws` - show path location of aws-cli
+  * `aws --version` - show aws-cli semver version
+* View credentials and config file: 
+  * `open ~/.aws/credentials`
+  * `open ~/.aws/config`
