@@ -22,9 +22,9 @@ aws sso logout
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access". This will display various types of credentials - we'll just use the first ones in the section named "AWS IAM Identity Center credentials (Recommended)"
 3. CLI: run 
-  ```
-  aws configure sso
-  ```
+   ```
+   aws configure sso
+   ```
 4. CLI: Use the information from your SSO account (displayed in the browser) to answer the CLI prompts (the SSO session name can be whatever)<br />
    a. See more: [SSO token provider configuration](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)<br />
    b. Example:
