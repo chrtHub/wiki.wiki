@@ -1,4 +1,5 @@
-# AWS CLI v2
+## AWS CLI v2
+
 ### Resources
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Installing latest version of CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
@@ -47,3 +48,7 @@ open ~/.aws/config
    CLI default client Region [None]: us-east-01
    CLI default output format [None]: json
    ```
+
+## Boto3 (Python SDK)
+- [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html)
+
