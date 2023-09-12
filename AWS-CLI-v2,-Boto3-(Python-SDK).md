@@ -21,7 +21,10 @@ aws sso logout
 0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
-3. CLI: run `aws configure sso` (run this to login again, too)
+3. CLI: run 
+  ```
+  aws configure sso
+  ```
 4. CLI: Use the information from your SSO account (displayed in the browser) to answer the CLI prompts (the SSO session name can be whatever)<br />
    a. See more: [SSO token provider configuration](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)<br />
    b. Example:
