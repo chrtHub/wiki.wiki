@@ -19,15 +19,22 @@ open ~/.aws/config
 ```
 
 ### Setup using SSO
+#### Prerequisite
+
+- [Install AWS CLI V2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+- You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
+
+#### Steps
+
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
-3. CLI: run `aws configure sso`
-4. CLI: Use the information from your SSO account to answer the CLI prompts (the SSO session name can be whatever)<br />
+3. CLI: run `aws configure sso` (run this to login again, too)
+4. CLI: Use the information from your SSO account (displayed in the browser) to answer the CLI prompts (the SSO session name can be whatever)<br />
    a. See more: [SSO token provider configuration](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)<br />
    b. Example:
 
    ```sh
-   SSO session name (Recommended): monjo-sso
+   SSO session name (Recommended): aaron-session
    SSO start URL [None]: https://chrtsso.awsapps.com/start#
    SSO region [None]: us-east-1
    SSO registration scopes [sso:account:access]:
@@ -38,7 +45,11 @@ open ~/.aws/config
 
    Then enter the code:
 
-   JTTD-DTRT
+   TJCP-FRKZ
+   The only AWS account available to you is: ##REDACTED##
+   Using the account ID ##REDACTED##
+   The only role available to you is: AWSPowerUserAccess
+   Using the role name "AWSPowerUserAccess"
    ```
 
 5. Browser: login using your username, password, and MFA TOTP
@@ -47,7 +58,19 @@ open ~/.aws/config
    ```sh
    CLI default client Region [None]: us-east-01
    CLI default output format [None]: json
+   CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
    ```
+8. Test it out using a command like `aws s3 ls --profile aaron`
+9. To edit the configuration, run:
+   ```
+   open ~/.aws/config
+   ```
+10. To login later, run:
+
+```
+aws sso login --profile aaron
+```
+
 
 ### Questions
 - In `~/.aws/config`, can `[profile aaron]` be renamed to `[default]` to prevent needing to type `--profile aaron`?
