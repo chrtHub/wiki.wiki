@@ -1,31 +1,24 @@
 ## AWS CLI v2
 
+### Questions
+- In `~/.aws/config`, can `[profile aaron]` be renamed to `[default]` to prevent needing to type `--profile aaron`?
+
+
 ### Resources
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
-* [Installing latest version of CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+* [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
-### Commands
+### Session (after setup has been done)
 ```
-which aws
-```
-```
-aws --version
+aws sso login
 ```
 ```
-open ~/.aws/credentials
-```
-```
-open ~/.aws/config
+aws sso logout
 ```
 
 ### Setup using SSO
-#### Prerequisite
 
-- [Install AWS CLI V2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-- You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
-
-#### Steps
-
+0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
 3. CLI: run `aws configure sso` (run this to login again, too)
@@ -71,9 +64,17 @@ open ~/.aws/config
 aws sso login --profile aaron
 ```
 
-
-### Questions
-- In `~/.aws/config`, can `[profile aaron]` be renamed to `[default]` to prevent needing to type `--profile aaron`?
+### Configuration
+```sh
+# find the CLI path
+which aws
+# find the CLI version
+aws --version
+# open the credentials file (ought to be empty - use SSO login only)
+open ~/.aws/credentials
+# open the config file - out to have SSO profile(s) information
+open ~/.aws/config
+```
 
 ## Boto3 (Python SDK)
 
