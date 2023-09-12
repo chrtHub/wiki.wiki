@@ -1,3 +1,7 @@
+## Sign In to the AWS Console
+- As an IAM User - [signin.aws.amazon.com](https://signin.aws.amazon.com/)
+- As a SSO User - [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start)
+
 ## AWS IAM
 **[Security best practice in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)** - updated July 14th, 2022
 - Require human users to use federation with an identity provider to access AWS using temporary credentials
