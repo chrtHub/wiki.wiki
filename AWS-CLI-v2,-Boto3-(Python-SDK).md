@@ -52,7 +52,7 @@ aws sso logout
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
    ```
 8. Test it out using a command like `aws s3 ls --profile aaron`
-9 Note - a profile in `~/.aws/config` such as `[profile aaron]` can be renamed to `[default]` to prevent needing to type `--profile aaron`
+9. Note - a profile in `~/.aws/config` such as `[profile aaron]` can be renamed to `[default]` to prevent needing to type `--profile aaron`
 
 ### Configuration
 ```sh
