@@ -26,6 +26,10 @@
 * Zoom - TODO
   * requires 10 paid users to use SSO and custom subdomain url
 
+## Policies and Permissions
+* [Cedar](https://www.cedarpolicy.com/en) - "Cedar is a language for defining permissions as policies"
+* [Using Open Source Cedar to Write and Enforce Custom Authorization Policies](https://aws.amazon.com/blogs/opensource/using-open-source-cedar-to-write-and-enforce-custom-authorization-policies/)
+
 ## AWS CloudTrail
 * CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
   * [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
