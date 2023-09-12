@@ -10,7 +10,7 @@
 
 ### Session (after setup has been done)
 ```
-aws sso login
+aws sso login --profile aaron
 ```
 ```
 aws sso logout
@@ -54,15 +54,6 @@ aws sso logout
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
    ```
 8. Test it out using a command like `aws s3 ls --profile aaron`
-9. To edit the configuration, run:
-   ```
-   open ~/.aws/config
-   ```
-10. To login later, run:
-
-```
-aws sso login --profile aaron
-```
 
 ### Configuration
 ```sh
