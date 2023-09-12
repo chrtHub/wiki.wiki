@@ -76,7 +76,7 @@ open ~/.aws/config
 
 ### Docs
 - [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
-  - [Assume Role With Web Identity Provider](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#assume-role-with-web-identity-provider)
+  - Configure via [AWS IAM Identity Center](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#aws-iam-identity-center)
 - [PyPI](https://pypi.org/project/boto3/)
 
 ### Use
