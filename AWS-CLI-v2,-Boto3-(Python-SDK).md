@@ -75,28 +75,16 @@ open ~/.aws/config
 ### Use
 0. Set up AWS CLI v2 with SSO credentials as described above
 1. Run a virtual environment via `pipenv shell` then run python shell via `python`
-```sh
- ~/Repos/MonjoInc/fastapi-01   main  pipenv shell
-Launching subshell in virtual environment...
- . /Users/aaroncarver/.local/share/virtualenvs/fastapi-01-SDFK3o6E/bin/activate
- ~/Repos/MonjoInc/fastapi-01   main   . /Users/aaroncarver/.local/share/virtualenvs/fastapi-01-SDFK3o6E/bin/activat
-e
-(fastapi-01)  ~/Repos/MonjoInc/fastapi-01   main  python
-Python 3.11.5 (v3.11.5:cce6ba91b3, Aug 24 2023, 10:50:31) [Clang 13.0.0 (clang-1300.0.29.30)] on darwin
-Type "help", "copyright", "credits" or "license" for more information.
->>> 
-```
-2. Run the following in the python shell:
+![pipenv and python shell](https://github.com/chrtHub/wiki/assets/59704103/f02081b7-565b-4e41-b1e7-4001787d96c2)
+2. Type the following into the Python shell:
 ```
 import boto3
 s3 = boto3.resource('s3')
 for bucket in s3.buckets.all():
   print(bucket.name)
 ```
-3. If you have S3 buckets in your account, they ought to be printed out like:
-```
-monjo-sso
-```
+3. If you have S3 buckets in your account, they ought to be printed out like: <br />
+![boto3 s3](https://github.com/chrtHub/wiki/assets/59704103/4d8d45d2-afd8-4126-9346-aae851f436f2)
 
 ### Examples
 ```py
