@@ -49,12 +49,18 @@ open ~/.aws/config
    CLI default output format [None]: json
    ```
 
+### Questions
+- In `~/.aws/config`, can `[profile aaron]` be renamed to `[default]` to prevent needing to type `--profile aaron`?
+
 ## Boto3 (Python SDK)
 
 ### Docs
 - [Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
+- [PyPI](https://pypi.org/project/boto3/)
 
-### Configuration
+### Configuration & Credentials
+- Configuration 
+
 - Credentials via AWS IAM Identity Center - [docs](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/credentials.html#aws-iam-identity-center)
   - [GitHub issue](https://github.com/aws/aws-cli/issues/6316)
 
@@ -62,6 +68,7 @@ open ~/.aws/config
 ```py
 todo
 ```
+- `client` vs. `resource`?
 
 ### More
 - [AWS Common Runtime (CRT) libraries](https://docs.aws.amazon.com/sdkref/latest/guide/common-runtime.html) - "a base library of the SDKs"
