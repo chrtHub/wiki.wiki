@@ -17,6 +17,9 @@
 
 ## AWS IAM Identity Center
 * [User Guide](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
+* Permissions are assigned to Roles
+* Roles also have a list of trusted principals that can be used to "assume" the role
+* Principals can assume roles by authenticating with STS which grants tokens
 
 ## SSO Apps
 * AWS - TODO
@@ -29,6 +32,7 @@
 ## Policies and Permissions
 * [Cedar](https://www.cedarpolicy.com/en) - "Cedar is a language for defining permissions as policies"
 * [Using Open Source Cedar to Write and Enforce Custom Authorization Policies](https://aws.amazon.com/blogs/opensource/using-open-source-cedar-to-write-and-enforce-custom-authorization-policies/)
+* [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
 
 ## AWS CloudTrail
 * CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
