@@ -20,7 +20,7 @@ aws sso logout
 
 0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
 1. Browser: Login at [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start#/)
-2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access"
+2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access". This will display various types of credentials - we'll just use the first ones in the section named "AWS IAM Identity Center credentials (Recommended)"
 3. CLI: run 
   ```
   aws configure sso
@@ -35,24 +35,23 @@ aws sso logout
    SSO region [None]: us-east-1
    SSO registration scopes [sso:account:access]:
    Attempting to automatically open the SSO authorization page in your default browser.
-   If the browser does not open or you wish to use a different device to authorize this request,      open the following URL:
+   If the browser does not open or you wish to use a different device to authorize this request, open the following URL:
 
    https://device.sso.us-east-1.amazonaws.com/
 
    Then enter the code:
 
    TJCP-FRKZ
+   ```
+5. Browser: login using your username, password, and MFA TOTP
+6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
+7. CLI: Specify a "default client Region" and "default output format"
+   ```sh
    The only AWS account available to you is: ##REDACTED##
    Using the account ID ##REDACTED##
    The only role available to you is: AWSPowerUserAccess
    Using the role name "AWSPowerUserAccess"
-   ```
-
-5. Browser: login using your username, password, and MFA TOTP
-6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
-7. CLI: if prompted, specify a "default client Region" and "default output format"
-   ```sh
-   CLI default client Region [None]: us-east-01
+   CLI default client Region [None]: us-east-1
    CLI default output format [None]: json
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
    ```
