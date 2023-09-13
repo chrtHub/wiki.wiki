@@ -14,8 +14,10 @@
 
 ## Accounts and Organizations
 
-- [Organizing AWS Environment Using Multiple Accounts Whitepaper](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment) - published March 15, 2023
-- [Management and Governance Cloud Environment Guide](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide) - some guidance and lists of tools, e.g. [Control Services](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide/aws-controls-and-guardrails-services.html)
+- [Organizing AWS Environment Using Multiple Accounts Whitepaper](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment) - 
+- [Security Reference Architecture (AWS SRA)](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html) - "a holistic set of guidelines for deploying the full complement of AWS security services in a multi-account environment"
+- AWS Well-Architected Guidance: [Management and Governance Cloud Environment Guide](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide) - some guidance and lists of tools, e.g. [Control Services](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide/aws-controls-and-guardrails-services.html)
+- [Best Practices for AWS Organizations Service Control Policies in a Multi-Account Environment](https://aws.amazon.com/blogs/industries/best-practices-for-aws-organizations-service-control-policies-in-a-multi-account-environment/) - blog post
 
 ### IAM 
 - [User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
