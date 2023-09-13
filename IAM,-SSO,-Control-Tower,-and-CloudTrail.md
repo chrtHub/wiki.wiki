@@ -1,9 +1,46 @@
 ## Sign In to the AWS Console
-- As an IAM User - [signin.aws.amazon.com](https://signin.aws.amazon.com/)
 - As a SSO User - [chrtsso.awsapps.com/start](https://chrtsso.awsapps.com/start)
+- As an IAM User - [signin.aws.amazon.com](https://signin.aws.amazon.com/)
 
-## AWS IAM
-**[Security best practice in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)** - updated July 14th, 2022
+## Sign in to Apps via SSO
+* AWS - TODO
+* GitHub - TODO
+* Google Workspace - TODO
+* Stripe - TODO
+* Zoom - TODO
+  * requires 10 paid users to use SSO and custom subdomain url
+
+## TODO
+
+
+## AWS IAM Identity Center, IAM, Organizations, and Resource Access Manager
+
+### Overview
+- [Organizing AWS Environment Using Multiple Accounts Whitepaper](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment) - published March 15, 2023
+- [Development and Test on Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/development-and-test-on-aws/development-and-test-on-aws.html) - published June 29, 2021
+
+### IAM Identity Center
+* [User Guide](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
+* Permissions are assigned to Roles
+* Roles also have a list of trusted principals that can be used to "assume" the role
+* Principals can assume roles by authenticating with STS which grants tokens
+
+### IAM 
+- ...
+
+### Organizations
+- ...
+
+### Resource Access Manger
+- ...
+
+## AWS CloudTrail
+* CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+  * [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
+
+
+## Security best practice in IAM
+**[User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)** - updated July 14th, 2022
 - Require human users to use federation with an identity provider to access AWS using temporary credentials
 - Require workloads to use temporary credentials with IAM roles to access AWS
 - Require multi-factor authentication (MFA)
@@ -19,25 +56,7 @@
 - Establish permissions guardrails across multiple accounts
 - Use permissions boundaries to delegate permissions management within an account
 
-## AWS IAM Identity Center
-* [User Guide](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
-* Permissions are assigned to Roles
-* Roles also have a list of trusted principals that can be used to "assume" the role
-* Principals can assume roles by authenticating with STS which grants tokens
-
-## SSO Apps
-* AWS - TODO
-* GitHub - TODO
-* Google Workspace - TODO
-* Stripe - TODO
-* Zoom - TODO
-  * requires 10 paid users to use SSO and custom subdomain url
-
 ## Policies and Permissions
 * [Cedar](https://www.cedarpolicy.com/en) - "Cedar is a language for defining permissions as policies"
 * [Using Open Source Cedar to Write and Enforce Custom Authorization Policies](https://aws.amazon.com/blogs/opensource/using-open-source-cedar-to-write-and-enforce-custom-authorization-policies/)
 * [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
-
-## AWS CloudTrail
-* CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-  * [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
