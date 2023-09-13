@@ -32,7 +32,7 @@ aws sso logout
 
    ```sh
    SSO session name (Recommended): aaron-session
-   SSO start URL [None]: https://chrtsso.awsapps.com/start#
+   SSO start URL [None]: https://monjo.awsapps.com/start#
    SSO region [None]: us-east-1
    SSO registration scopes [sso:account:access]:
    Attempting to automatically open the SSO authorization page in your default browser.
