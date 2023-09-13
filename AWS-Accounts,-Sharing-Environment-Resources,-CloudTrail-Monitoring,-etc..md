@@ -46,11 +46,6 @@
 - Share resources with OUs
 - Visibility as if the service was in their account - different than resource-based policy which require explicit reference by ARN for visibility
 
-## Monitoring
-* CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+## CloudTrail Monitoring
+* [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
   * [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
-
-## Policies and Permissions
-* [Cedar](https://www.cedarpolicy.com/en) - "Cedar is a language for defining permissions as policies"
-* [Using Open Source Cedar to Write and Enforce Custom Authorization Policies](https://aws.amazon.com/blogs/opensource/using-open-source-cedar-to-write-and-enforce-custom-authorization-policies/)
-* [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
