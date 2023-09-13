@@ -46,18 +46,33 @@ aws sso logout
    ```
 5. Browser: login using your username, password, and MFA TOTP
 6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
-7. CLI: Specify a "default client Region" and "default output format"
+7. CLI: If given a choice of accounts, choose the one related to the `staging` environment and resources
    ```sh
-   The only AWS account available to you is: ##REDACTED##
+   There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
-   The only role available to you is: AWSPowerUserAccess
+   The only role available to you is: PowerUserAccess
    Using the role name "AWSPowerUserAccess"
+   ```
+8. CLI: Set *"CLI default client Region"* to `us-east-1`, *"CLI default output format"* to `json`, and *"CLI profile name [...]"* to `default`
+   ```sh
    CLI default client Region [None]: us-east-1
    CLI default output format [None]: json
-   CLI profile name [AWSPowerUserAccess-##REDACTED##]: aaron
+   CLI profile name [AWSPowerUserAccess-##REDACTED##]: default
    ```
-8. Test it out using a command like `aws s3 ls --profile aaron`
-9. Note - a profile in `~/.aws/config` such as `[profile aaron]` can be renamed to `[default]` to prevent needing to type `--profile aaron`
+9. Test it out using a command like `aws s3 ls`
+10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used.
+   ```txt
+   [default]
+   sso_session = aaron-session
+   sso_account_id = ##REDACTED##
+   sso_role_name = PowerUserAccess
+   region = us-east-1
+   output = json
+   [sso-session aaron-session]
+   sso_start_url = https://monjo.awsapps.com/start#
+   sso_region = us-east-1
+   sso_registration_scopes = sso:account:access
+   ```
 
 ### Configuration
 ```sh
