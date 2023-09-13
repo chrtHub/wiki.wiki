@@ -10,9 +10,6 @@
 * Zoom - TODO
   * requires 10 paid users to use SSO and custom subdomain url
 
-## TODO
-
-
 ## AWS IAM Identity Center, IAM, Organizations, and Resource Access Manager
 
 ### Overview
@@ -31,13 +28,17 @@
 ### Organizations
 - ...
 
-### Resource Access Manger
-- ...
+### Resource Access Manger 
+- [User Guide](https://docs.aws.amazon.com/ram/latest/userguide/what-is.html)
+- Share resources with OUs
+- Visibility as if the service was in their account - different than resource-based policy which require explicit reference by ARN for visibility
 
 ## AWS CloudTrail
 * CloudTrail - [User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
   * [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
 
+## Well-Architected
+- [Management and Governance Cloud Environment Guide](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide) - some guidance and lists of tools, e.g. [Control Services](https://docs.aws.amazon.com/wellarchitected/latest/management-and-governance-guide/aws-controls-and-guardrails-services.html)
 
 ## Security best practice in IAM
 **[User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)** - updated July 14th, 2022
