@@ -94,9 +94,12 @@ for bucket in s3.buckets.all():
 
 ### Examples
 ```py
-todo
+# todo
+import boto3
+s3 = boto3.resource("s3")
+for bucket in s3.buckets.all():
+    print(bucket.name)
 ```
-- `client` vs. `resource`?
 
 ### More
 - [AWS Common Runtime (CRT) libraries](https://docs.aws.amazon.com/sdkref/latest/guide/common-runtime.html) - "a base library of the SDKs"
