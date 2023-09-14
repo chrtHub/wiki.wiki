@@ -65,7 +65,7 @@ aws sso logout
    [default]
    sso_session = aaron-session
    sso_account_id = ##REDACTED##
-   sso_role_name = PowerUserAccess
+   sso_role_name = workload-a-staging_PowerUser
    region = us-east-1
    output = json
    [sso-session aaron-session]
