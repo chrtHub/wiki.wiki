@@ -50,8 +50,8 @@ aws sso logout
    ```sh
    There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
-   The only role available to you is: PowerUserAccess
-   Using the role name "AWSPowerUserAccess"
+  The only role available to you is: workload-a-staging_PowerUser
+  Using the role name "workload-a-staging_PowerUser"
    ```
 8. CLI: Set *"CLI default client Region"* to `us-east-1`, *"CLI default output format"* to `json`, and *"CLI profile name [...]"* to `default`
    ```sh
