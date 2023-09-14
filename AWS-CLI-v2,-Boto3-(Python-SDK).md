@@ -61,7 +61,7 @@ aws sso logout
    ```
 9. Test it out using a command like `aws s3 ls`
 10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used.
-   ```txt
+   ```
    [default]
    sso_session = aaron-session
    sso_account_id = ##REDACTED##
