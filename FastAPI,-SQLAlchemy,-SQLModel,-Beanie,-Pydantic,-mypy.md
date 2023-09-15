@@ -51,8 +51,10 @@
 
 # ODMantic - NoSQL ODM
 
-# Pydantic 
-- Pydantic type validation - [docs](https://docs.pydantic.dev/latest/), [package](https://pypi.org/project/pydantic/), [repo](https://github.com/pydantic/pydantic)
+# Pydantic - data validation for Python
+-[docs](https://docs.pydantic.dev/latest/)
+- [package](https://pypi.org/project/pydantic/) 
+- [repo](https://github.com/pydantic/pydantic)
 ```py
 from datetime import datetime
 
@@ -79,7 +81,9 @@ print(user.id)
 ```
 
 # mypy - static type checker
-- [mypy](https://mypy.readthedocs.io/en/latest/index.html)
+- [Docs](https://mypy.readthedocs.io/en/stable/)
+- [Repo](https://github.com/python/mypy)
+- [Site](https://www.mypy-lang.org/)
 
 
 
