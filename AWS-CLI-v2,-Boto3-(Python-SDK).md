@@ -5,13 +5,14 @@
 * [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
 ### Session (after setup has been done)
+- Login using a profile set as `[default]`
+  - Uses or starts a session in the browser
+```
+aws sso login
+```
 - Login using a named profile
 ```
 aws sso login --profile aaron
-```
-- Login using a profile set as `[default]`
-```
-aws sso login
 ```
 - Logout
 ```
