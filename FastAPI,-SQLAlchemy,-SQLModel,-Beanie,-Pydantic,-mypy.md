@@ -49,12 +49,14 @@
 - [Docs](https://sqlmodel.tiangolo.com/)
 - Alembic(?) - DB migrations
 
-# ODMantic - NoSQL ODM
+# Beanie - NoSQL ODM
 
 # Pydantic - data validation for Python
 -[docs](https://docs.pydantic.dev/latest/)
 - [package](https://pypi.org/project/pydantic/) 
 - [repo](https://github.com/pydantic/pydantic)
+- https://jsontopydantic.com/
+
 ```py
 from datetime import datetime
 
