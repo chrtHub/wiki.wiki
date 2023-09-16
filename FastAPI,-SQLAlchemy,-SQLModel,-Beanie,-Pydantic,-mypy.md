@@ -84,7 +84,7 @@ print(user.id)
 - [Docs](https://mypy.readthedocs.io/en/stable/)
 - [Repo](https://github.com/python/mypy)
 - [Site](https://www.mypy-lang.org/)
-
+- [Blog](https://mypy-lang.blogspot.com/)
 
 
 ## Types (to be updated)
