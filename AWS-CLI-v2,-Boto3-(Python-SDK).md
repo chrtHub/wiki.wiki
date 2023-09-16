@@ -4,15 +4,11 @@
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
-### Session (after setup has been done)
-- Login using a profile set as `[default]`
-  - Uses or starts a session in the browser
+### Start a Session (after setup has been done)
+- Uses or starts a session in the browser - only use the "staging" environment account for CLI v2 sessions (ought to be the only profile set up in `~/.aws/config`)
 ```
-aws sso login
-```
-- Login using a named profile
-```
-aws sso login --profile aaron
+aws sso login # to use the 'default' profile
+aws sso login --profile aaron # to use a profile named 'aaron'
 ```
 - Logout
 ```
@@ -47,7 +43,7 @@ aws sso logout
    ```
 5. Browser: login using your username, password, and MFA TOTP
 6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
-7. CLI: If given a choice of accounts, choose the one related to the `staging` environment and resources
+7. CLI: If given a choice of accounts, **choose the one related to the "staging" environment and resources - don't use the "prod" account credentials**
    ```sh
    There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
