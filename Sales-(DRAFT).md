@@ -5,7 +5,7 @@
   * Grow that 10% per week. 
   * 1.1^13 = 3.5 (3 months)
   * 1.1^26 = 12 (6 months)
-* Monjo: 0 as of 2023-06-02
+* Monjo: 0 as of 2023-10-22
 
 ### CRM
 * what software to use? 
