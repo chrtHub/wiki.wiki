@@ -16,4 +16,4 @@
   - [Neural Networks / Deep Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
 
 ### Udemy Course(s)
-- [Master statistics & machine learning: intuition, math, code](https://www.udemy.com/course/pytorch-for-deep-learning-with-python-bootcamp/learn/)
+- [Master statistics & machine learning: intuition, math, code](https://www.udemy.com/course/statsml_x/)
