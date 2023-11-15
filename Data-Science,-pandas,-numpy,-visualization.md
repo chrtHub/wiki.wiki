@@ -17,3 +17,10 @@
 
 ### Udemy Course(s)
 - [Master statistics & machine learning: intuition, math, code](https://www.udemy.com/course/statsml_x/)
+
+### pandas, numpy
+- 
+
+### Visualizations
+- 
+
