@@ -54,7 +54,7 @@ open ~/.aws/config
    ```
 5. Browser: login using your username, password, and MFA TOTP
 6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
-7. CLI: If given a choice of accounts, **choose the one related to the "staging" environment and resources - don't use the "prod" account credentials**
+7. CLI: If given a choice of accounts, **choose the one related to the "prod" environment and resources - the "staging" account credentials will be used in the future**
    ```sh
    There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
