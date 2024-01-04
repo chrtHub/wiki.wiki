@@ -3,6 +3,17 @@
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
+## Start a Session (after setup has been done)
+- Uses or starts a session in the browser - only use the "staging" environment account for CLI v2 sessions (ought to be the only profile set up in `~/.aws/config`)
+```
+aws sso login # to use the 'default' profile
+aws sso login --profile aaron # to use a profile named 'aaron'
+```
+- Logout
+```
+aws sso logout
+```
+
 ## View the AWS CLI SSO Configuration file
 ```sh
 # find the CLI path
@@ -13,17 +24,6 @@ aws --version
 open ~/.aws/credentials
 # open the config file - out to have SSO profile(s) information
 open ~/.aws/config
-```
-
-## Start a Session (after setup has been done)
-- Uses or starts a session in the browser - only use the "staging" environment account for CLI v2 sessions (ought to be the only profile set up in `~/.aws/config`)
-```
-aws sso login # to use the 'default' profile
-aws sso login --profile aaron # to use a profile named 'aaron'
-```
-- Logout
-```
-aws sso logout
 ```
 
 ## Set Up using IAM Identity Center (f/k/a SSO) ([Configure the AWS CLI to use AWS IAM Identity Center](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html))
