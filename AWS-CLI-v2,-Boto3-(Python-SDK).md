@@ -1,10 +1,21 @@
-## AWS CLI v2
+# AWS CLI v2
 
-### Resources
 * [User Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 * [Install AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
-### Start a Session (after setup has been done)
+## View the AWS CLI SSO Configuration file
+```sh
+# find the CLI path
+which aws
+# find the CLI version
+aws --version
+# open the credentials file (ought to be empty - use SSO login only)
+open ~/.aws/credentials
+# open the config file - out to have SSO profile(s) information
+open ~/.aws/config
+```
+
+## Start a Session (after setup has been done)
 - Uses or starts a session in the browser - only use the "staging" environment account for CLI v2 sessions (ought to be the only profile set up in `~/.aws/config`)
 ```
 aws sso login # to use the 'default' profile
@@ -15,7 +26,7 @@ aws sso login --profile aaron # to use a profile named 'aaron'
 aws sso logout
 ```
 
-### Setup using IAM Identity Center (f/k/a SSO) ([Configure the AWS CLI to use AWS IAM Identity Center](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html))
+## Set Up using IAM Identity Center (f/k/a SSO) ([Configure the AWS CLI to use AWS IAM Identity Center](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html))
 0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
 1. Browser: Login at [monjo.awsapps.com/start](https://monjo.awsapps.com/start#/)
 2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access". This will display various types of credentials - we'll just use the first ones in the section named "AWS IAM Identity Center credentials (Recommended)"
@@ -56,7 +67,7 @@ aws sso logout
    CLI default output format [None]: json
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: default
    ```
-9. Test it out using a command like `aws s3 ls`
+9. Test it out using a command like `aws sts get-caller-identity` or `aws s3 ls` (will return nothing if no S3 files exist in the account)
 10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used.
     ```
     [sso-session aaron]
@@ -71,18 +82,6 @@ aws sso logout
     region = us-east-1
     output = json
     ```
-
-### Configuration
-```sh
-# find the CLI path
-which aws
-# find the CLI version
-aws --version
-# open the credentials file (ought to be empty - use SSO login only)
-open ~/.aws/credentials
-# open the config file - out to have SSO profile(s) information
-open ~/.aws/config
-```
 
 ## Boto3 (Python SDK)
 
