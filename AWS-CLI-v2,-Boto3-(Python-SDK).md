@@ -68,7 +68,7 @@ open ~/.aws/config
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: default
    ```
 9. Test it out using a command like `aws sts get-caller-identity` or `aws s3 ls` (will return nothing if no S3 files exist in the account)
-10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used.
+10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used. I recommend setting one role to `[default]` as seen below.
     ```
     [sso-session aaron]
     sso_start_url = https://monjo.awsapps.com/start#
