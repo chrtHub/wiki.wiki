@@ -28,7 +28,7 @@ aws sso logout
    b. Example:
 
    ```sh
-   SSO session name (Recommended): aaron-session
+   SSO session name (Recommended): aaron
    SSO start URL [None]: https://monjo.awsapps.com/start#
    SSO region [None]: us-east-1
    SSO registration scopes [sso:account:access]:
@@ -47,8 +47,8 @@ aws sso logout
    ```sh
    There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
-   The only role available to you is: workload-a-staging_PowerUser
-   Using the role name "workload-a-staging_PowerUser"
+   The only role available to you is: workload-a-prod_PowerUser
+   Using the role name "workload-a-prod_PowerUser"
    ```
 8. CLI: Set *"CLI default client Region"* to `us-east-1`, *"CLI default output format"* to `json`, and *"CLI profile name [...]"* to `default`
    ```sh
@@ -58,18 +58,19 @@ aws sso logout
    ```
 9. Test it out using a command like `aws s3 ls`
 10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used.
-   ```
-   [default]
-   sso_session = aaron-session
-   sso_account_id = ##REDACTED##
-   sso_role_name = workload-a-staging_PowerUser
-   region = us-east-1
-   output = json
-   [sso-session aaron-session]
-   sso_start_url = https://monjo.awsapps.com/start#
-   sso_region = us-east-1
-   sso_registration_scopes = sso:account:access
-   ```
+    ```
+    [sso-session aaron]
+    sso_start_url = https://monjo.awsapps.com/start#
+    sso_region = us-east-1
+    sso_registration_scopes = sso:account:access
+    
+    [default]
+    sso_session = aaron
+    sso_account_id = 299096327032
+    sso_role_name = workload-a-prod_PowerUser
+    region = us-east-1
+    output = json
+    ```
 
 ### Configuration
 ```sh
