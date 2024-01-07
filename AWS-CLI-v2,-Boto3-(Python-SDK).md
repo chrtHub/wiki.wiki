@@ -28,13 +28,39 @@ open ~/.aws/config
 
 ## Set Up using IAM Identity Center (f/k/a SSO) ([Configure the AWS CLI to use AWS IAM Identity Center](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html))
 0. Prerequisite: You'll need an AWS Account that (a) is in the Monjo organization, and (b) has appropriate permission to access the AWS Console
-1. Browser: Login at [monjo.awsapps.com/start](https://monjo.awsapps.com/start#/)
-2. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access". This will display various types of credentials - we'll just use the first ones in the section named "AWS IAM Identity Center credentials (Recommended)"
-3. CLI: run 
+1. **Complete first for the "staging" account, then for the "prod" account. Then end result, viewable with `open ~/.aws/config`, will look similar to this:**
+```
+[sso-session aaron-staging]
+sso_start_url = https://monjo.awsapps.com/start#
+sso_region = us-east-1
+sso_registration_scopes = sso:account:access
+
+[profile staging]
+sso_session = aaron-staging
+sso_account_id = 432143214321
+sso_role_name = workload-a-staging_PowerUser
+region = us-east-1
+output = json
+
+[sso-session aaron-prod]
+sso_start_url = https://monjo.awsapps.com/start#
+sso_region = us-east-1
+sso_registration_scopes = sso:account:access
+
+[profile prod]
+sso_session = aaron-prod
+sso_account_id = 123412341234
+sso_role_name = workload-a-prod_PowerUser
+region = us-east-1
+output = json
+```
+2. Browser: Login at [monjo.awsapps.com/start](https://monjo.awsapps.com/start#/)
+3. Browser: Select the AWS Account you want to use to log in to AWS CLI v2 and click "Command line or programmatic access". This will display various types of credentials - we'll just use the first ones in the section named "AWS IAM Identity Center credentials (Recommended)"
+4. CLI: run 
    ```
    aws configure sso
    ```
-4. CLI: Use the information from your SSO account (displayed in the browser) to answer the CLI prompts (the SSO session name can be whatever)<br />
+5. CLI: Use the information from your SSO account (displayed in the browser) to answer the CLI prompts (the SSO session name can be whatever)<br />
    a. See more: [SSO token provider configuration](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)<br />
    b. Example:
 
@@ -52,36 +78,22 @@ open ~/.aws/config
 
    TJCP-FRKZ
    ```
-5. Browser: login using your username, password, and MFA TOTP
-6. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
-7. CLI: If given a choice of accounts, **choose the one related to the "prod" environment and resources - the "staging" account credentials will be used in the future**
+6. Browser: login using your username, password, and MFA TOTP
+7. Browser: Agree to the prompt like: "Allow botocore-client-monjo-sso to access your data?"
+8. CLI: Choose an account and enter appropriate responses
    ```sh
    There are 2 AWS accounts available to you.
    Using the account ID ##REDACTED##
    The only role available to you is: workload-a-prod_PowerUser
    Using the role name "workload-a-prod_PowerUser"
    ```
-8. CLI: Set *"CLI default client Region"* to `us-east-1`, *"CLI default output format"* to `json`, and *"CLI profile name [...]"* to `default`
+9. CLI: Set *"CLI default client Region"* to `us-east-1`, *"CLI default output format"* to `json`, and *"CLI profile name [...]"* to `default`
    ```sh
    CLI default client Region [None]: us-east-1
    CLI default output format [None]: json
    CLI profile name [AWSPowerUserAccess-##REDACTED##]: default
    ```
-9. Test it out using a command like `aws sts get-caller-identity` or `aws s3 ls` (will return nothing if no S3 files exist in the account)
-10. To edit the configuration, run `open ~/.aws/config`. Note that if you choose a named profile in the step above, e.g. `aaron`, you can call the CLI like this: `aws s3 ls --profile aaron`. When no profile is specified, the `default` config is used. I recommend setting one role to `[default]` as seen below.
-    ```
-    [sso-session aaron]
-    sso_start_url = https://monjo.awsapps.com/start#
-    sso_region = us-east-1
-    sso_registration_scopes = sso:account:access
-    
-    [default]
-    sso_session = aaron
-    sso_account_id = 299096327032
-    sso_role_name = workload-a-prod_PowerUser
-    region = us-east-1
-    output = json
-    ```
+10. Test it out using a command like `aws sts get-caller-identity --profile xxx` or `aws s3 ls --profile xxx` (will return nothing if no S3 files exist in the account)
 
 ## Boto3 (Python SDK)
 
